@@ -42,12 +42,12 @@ Below is a categorized representation of Micronaut's current high level roadmap.
 * Kinesis 
 
 ## Build And Tooling
-* Gradle plugin
+* Gradle plugin ([v2.1.0](https://github.com/micronaut-projects/micronaut-core/wiki/Upcoming-Features-and-Improvements#micronaut-v210))
 * VS Code Plugin
 * Kotlin DSL For Gradle
 
 ## Cloud
-* Oracle Cloud Function 
+* Oracle Cloud Function ([v2.1.0](https://github.com/micronaut-projects/micronaut-core/wiki/Upcoming-Features-and-Improvements#micronaut-v210))
 * Better HashiCorp Vault Support 
 * AWS X-Ray
 * Native-image for Azure?
