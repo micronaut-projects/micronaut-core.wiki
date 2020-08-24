@@ -1,4 +1,4 @@
-Micronaut core follows the same naming practices described in [Micronaut Module Branch Naming](https://github.com/orgs/micronaut-projects/teams/core-developers/discussions/44). 
+Micronaut core follows the same naming practices described in [Micronaut Module Branch Naming](https://github.com/micronaut-projects/micronaut-core/wiki/Micronaut-Module-Branch-Naming). 
 
 Micronaut core's exposes always at least three branches: 
 
