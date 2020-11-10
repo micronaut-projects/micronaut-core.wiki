@@ -3,13 +3,56 @@
 Scala support is implemented by the inject-scala-plugin. 
 
 ## Issues
-* A lot of unimplemented code that has not been executed by tests ported over from inject-java-test
 
-    - In some case Scala's "???" method is used. If the code executes such method and "NotImplementedError" is thrown.
+* Features not implemented yet:
+    - AOP stuff
+
+* JSR-330 TCK 
+     - Static injection
+     - Scala does not support package-private methods (or fields) in a identical manner to Java. Injected methods in the RoundThing -> Tire -> SpareTire can not implemented in manner identical to Java. Scala supports "private with with respect to a package". 
+
+Java
+```
+package org.atinject.tck.auto;
+
+class Tire {...
+
+@Inject void injectPackagePrivateMethod() {...
+
+```
+```
+package org.atinject.tck.auto.accessories;
+
+public class SpareTire extends Tire {...
+
+@Inject void injectPackagePrivateMethod() {
+
+```
+
+Scala
+```
+package org.atinject.tck.auto
+
+class Tire {...
+
+@Inject private[auto] def injectPackagePrivateMethod (): Unit = {...
+```
+```
+package org.atinject.tck.auto.accessories
+
+public class SpareTire extends Tire {...
+@Inject override private[accessories] def injectPackagePrivateMethod(): Unit = {...
+
+```
+This does not compile since "private[accessories]" is more restrictive than "private[auto]". SpareTire.injectPackagePrivateMethod needs to 
+"private[auto]" which is not the exact equivalent of Java package-private. The scopes in Scala need to overlap and it *seems* that not injecting the overridden method is correct.
+
+
+* A lot of unimplemented code that has not been executed by tests ported over from inject-java-test. In some case Scala's "???" method is used. If the code executes such method and "NotImplementedError" is thrown. The intention is that these failures should occur as tests are ported/developed from the Scala version and desired behavior can be flesh out then. 
 
 * Code needs to refactored to be more idiomatic Scala. Some code was ported over from an equivalent Java implementation and auto-translated into Scala by IntelliJ and was left alone if tests passed. First priority was to make it work. 
     
-* There is some code that was translated over that may not be needed yet. This was done early in development where I was trying emulate too closely what Java or Groovy versions were trying to do.
+* There was some code that was translated over that may not be needed yet. This was done early in development where I was trying emulate too closely what Java or Groovy versions were trying to do. Some of this was just removed. 
 
 * Support for Scala built-in type like List, Option (as opposed to Java Optional). 
 
