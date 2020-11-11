@@ -2,10 +2,24 @@
 
 Scala support is implemented by the inject-scala-plugin. 
 
+## Use via SBT (Scala Build Tool)
+
+A quick proof of concept project using SBT worked just by adding lines below to `build.sbt` file:
+
+```
+resolvers += Resolver.mavenLocal // Needed now since this is not on a central repo anywhere yet
+
+libraryDependencies += "io.micronaut" % "micronaut-runtime" % "2.0.3.BUILD-SNAPSHOT"
+
+addCompilerPlugin("io.micronaut" % "micronaut-inject-scala-plugin" % "2.0.3.BUILD-SNAPSHOT")
+
+```
+
 ## Issues
 
 * Features not implemented yet:
     - AOP stuff
+
 
 * JSR-330 TCK 
      - Static injection
@@ -48,7 +62,6 @@ public class SpareTire extends Tire {...
 This does not compile since "private[accessories]" is more restrictive than "private[auto]". SpareTire.injectPackagePrivateMethod needs to 
 "private[auto]" which is not the exact equivalent of Java package-private. The scopes in Scala need to overlap and it *seems* that not injecting the overridden method is correct.
 
-
 * A lot of unimplemented code that has not been executed by tests ported over from inject-java-test. In some case Scala's "???" method is used. If the code executes such method and "NotImplementedError" is thrown. The intention is that these failures should occur as tests are ported/developed from the Scala version and desired behavior can be flesh out then. 
 
 * Code needs to refactored to be more idiomatic Scala. Some code was ported over from an equivalent Java implementation and auto-translated into Scala by IntelliJ and was left alone if tests passed. First priority was to make it work. 
@@ -62,5 +75,6 @@ This does not compile since "private[accessories]" is more restrictive than "pri
 * Dealing different versions of Scala has not been explored yet, like 2.12.x vs 2.13.x not to mention the upcoming Scala 3 (Dotty) release.
 
 * How does a project using SBT (Scala Build Tool) use this.
+
 
  
