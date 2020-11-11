@@ -1,6 +1,9 @@
 # Scala Support
 
-Scala support is implemented by the inject-scala-plugin. 
+Scala support is implemented by the inject-scala-plugin sub-project.
+
+* It is a Scala Compiler Plugin that executes during various phases of compilation similar to the Groovy implementation.
+
 
 ## Use via SBT (Scala Build Tool)
 
@@ -18,7 +21,8 @@ addCompilerPlugin("io.micronaut" % "micronaut-inject-scala-plugin" % "2.0.3.BUIL
 ## Issues
 
 * Features not implemented yet:
-    - AOP stuff
+    - AOP stuff like @Introduction
+    - 
 
 
 * JSR-330 TCK 
