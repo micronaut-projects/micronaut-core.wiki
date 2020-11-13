@@ -11,3 +11,10 @@
 + Improvements to notify developers when a event loop thread has been blocked
 + Enhancements to HttpClient to support request / response binding
 + Bug Fixes, API Enhancements, Module Updates
+
+## Micronaut v2.2.0
+
++ New Maven Plugin for Building Docker/Native Images
++ Push to Github in Micronaut Launch
++ Support for MQTT
++ Preview Support for R2DBC
