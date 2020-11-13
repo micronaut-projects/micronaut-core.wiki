@@ -18,6 +18,23 @@ addCompilerPlugin("io.micronaut" % "micronaut-inject-scala-plugin" % "2.0.3.BUIL
 
 ```
 
+```
+import javax.inject.Singleton
+import io.micronaut.context.ApplicationContext
+
+@Singleton
+class SomeBean {
+  def getMessage() = "hello world"
+}
+
+object Main extends App {
+  val context = ApplicationContext.run()
+
+  println(context.getBean(classOf[SomeBean]).getMessage)
+}
+```
+
+
 ## Issues
 
 * Features not implemented yet:
