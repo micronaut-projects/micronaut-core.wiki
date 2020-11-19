@@ -27,7 +27,7 @@ Below is a categorized representation of Micronaut's current high level roadmap.
 * Kerberos
 * CAS
 * Crypto
-* Client Credentials Grant
+* Client Credentials Grant ([v2.2.0](https://github.com/micronaut-projects/micronaut-core/wiki/Upcoming-Features-and-Improvements#micronaut-v220))
 * Improve X.509 Support
 
 ## Integration With Other Microservice Frameworks
