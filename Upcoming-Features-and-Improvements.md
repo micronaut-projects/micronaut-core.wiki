@@ -22,3 +22,5 @@
   + Support for [Client Credentials Grant](https://tools.ietf.org/html/rfc6749#section-4.4) 
   + Extra claims validation for `idtoken` authentication mode. 
 + Support for [JSON Feed](https://www.jsonfeed.org/). 
++ Gradle Plugin improvement to support testing with native images
++ Module and Dependency Upgrades
