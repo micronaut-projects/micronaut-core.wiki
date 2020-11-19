@@ -19,6 +19,6 @@
 + Support for MQTT
 + Preview Support for R2DBC
 + Security Improvements
-  + Support for Client Credentials Grant 
+  + Support for [Client Credentials Grant](https://tools.ietf.org/html/rfc6749#section-4.4) 
   + Extra claims validation for `idtoken` authentication mode. 
 + Support for [JSON Feed](https://www.jsonfeed.org/). 
