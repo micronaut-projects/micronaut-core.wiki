@@ -18,3 +18,6 @@
 + Push to Github in Micronaut Launch
 + Support for MQTT
 + Preview Support for R2DBC
++ Security Improvements
+  + Support for Client Credentials Grant 
+  + Extra claims validation for `idtoken` authentication mode. 
