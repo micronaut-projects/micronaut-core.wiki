@@ -21,4 +21,4 @@
 + Security Improvements
   + Support for Client Credentials Grant 
   + Extra claims validation for `idtoken` authentication mode. 
-+ Support for JSON Feeds. 
++ Support for [JSON Feed](https://www.jsonfeed.org/). 
