@@ -46,7 +46,7 @@ Below is a categorized representation of Micronaut's current high level roadmap.
 ## Build And Tooling
 * Gradle plugin ([v2.1.0](https://github.com/micronaut-projects/micronaut-core/wiki/Upcoming-Features-and-Improvements#micronaut-v210))
 * VS Code Plugin
-* Kotlin DSL For Gradle
+* Kotlin DSL For Gradle ([v2.2.0](https://github.com/micronaut-projects/micronaut-core/wiki/Upcoming-Features-and-Improvements#micronaut-v220))
 * Improved Maven Plugin ([v2.2.0](https://github.com/micronaut-projects/micronaut-core/wiki/Upcoming-Features-and-Improvements#micronaut-v220))
 
 ## Cloud
