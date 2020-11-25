@@ -1,4 +1,4 @@
-Micronaut core follows the same naming practices described in [Micronaut Module Branch Naming](https://github.com/micronaut-projects/micronaut-core/wiki/Micronaut-Module-Branch-Naming). 
+Micronaut Core and Starter follows the same naming practices described in [Micronaut Module Branch Naming](https://github.com/micronaut-projects/micronaut-core/wiki/Micronaut-Module-Branch-Naming). 
 
 Micronaut core's exposes always at least three branches: 
 
@@ -10,7 +10,7 @@ Micronaut core's exposes always at least three branches:
 
 Example scenario: 
 
-Micronaut current Patch version is 2.0.1. `master` is used as a default branch for that version. 
+Micronaut current Patch version is 2.0.1. `2.0.x` is used as a default branch for that version. 
 
 `micronaut-core` repo contains at least these two additional branches: 
 
