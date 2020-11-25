@@ -1,5 +1,3 @@
-# Upcoming Features and Improvements
-
 ## Micronaut v2.1.0
 + Oracle Cloud Function Support
 + Google Cloud Pub/Sub Support
@@ -24,3 +22,11 @@
 + Support for [JSON Feed](https://www.jsonfeed.org/). 
 + Gradle Plugin improvement to support testing with native images
 + Module and Dependency Upgrades
+
+## Micronaut v2.3.0
+
++ Maven Plugin Improvements + Joint Build with Gradle
++ Type Arguments Annotation Metadata
++ Support for JMS
++ Locale Resolution Solution
++ Extensible JSON Error Formatting + Problem JSON Support
