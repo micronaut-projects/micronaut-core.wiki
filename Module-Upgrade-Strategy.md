@@ -22,7 +22,7 @@ A couple of examples:
 A couple of notes on third party libraries and module versions:
 - If a module does not use semantic versioning, we should not assume any version change does not contain breaking changes.
 - Each upgrade of the third party library should be examined to determine what kinds of changes it has.
-> If the module only contains bugfixes or very minor improvements, it can be included in a patch release. If it contains new features that are not trivial then it should only be included in a new minor release of the module. If it contains breaking changes that have a real possibility of impacting our users, it should be included in the next major release of the module
+  - If the module only contains bugfixes or very minor improvements, it can be included in a patch release. If it contains new features that are not trivial then it should only be included in a new minor release of the module. If it contains breaking changes that have a real possibility of impacting our users, it should be included in the next major release of the module
 - A non semantic library module upgrade must be examined with care and then make the best decision of what version of the module it should go into. The version change itself has no impact on this decision. For example if library xyz increases from version 5 to 6 but it only contains bugfixes, it should go into a patch release of our module.
 
 This process of upgrading third party libraries is not clear or obvious, so we must use our best judgement.
