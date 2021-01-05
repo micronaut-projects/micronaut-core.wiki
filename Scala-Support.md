@@ -97,5 +97,5 @@ This does not compile since "private[accessories]" is more restrictive than "pri
 
 * How does a project using SBT (Scala Build Tool) use this.
 
-
+* Problems with @PostContruct and @PreDestroy annotated methods in Scala that throw Exceptions. The Scala version of io.micronaut.inject.close.BeanCloseOrderSpec fails with "java.lang.ClassFormatError: Illegal class name "throws[java/io/IOException]" in class file io/micronaut/inject/close/$CDefinitionClass". This appears to be a problem with micronaut-core generation of the *DefinitionClass.
  
