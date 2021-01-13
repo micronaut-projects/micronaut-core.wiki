@@ -59,7 +59,7 @@
   + I could use some help with releasing the module
   + Currently, it should be pretty comparable to other messaging implementations
 
-#### Ivan
+#### Iván
 + Merged a few PRs and did some releases
   + This morning while releasing views, it got stuck with sonatype, I could use some assistance debugging that
 + Been working on an issue with GraalVM that is currently not working on the release branch
