@@ -25,8 +25,12 @@
 
 ## Micronaut v2.3.0
 
-+ Maven Plugin Improvements + Joint Build with Gradle
++ Maven Plugin Improvements
 + Type Arguments Annotation Metadata
++ Introspection Executable Methods and Immutability Improvements
 + Support for JMS
 + Locale Resolution Solution
-+ Extensible JSON Error Formatting + Problem JSON Support
++ Host Resolution Improvements
++ Multitenancy Moved to its [own repo](https://github.com/micronaut-projects/micronaut-multitenancy)
++ Startup Banner
++ Module and Dependency Upgrades
