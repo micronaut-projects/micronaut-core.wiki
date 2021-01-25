@@ -1,14 +1,14 @@
-## Micronaut v2.1.0
-+ Oracle Cloud Function Support
-+ Google Cloud Pub/Sub Support
-+ Support for Kotlin 1.4
-+ Kotlin Projects Generated with Micronaut Starter will use Kotest
-+ Build system enhancements
-  + New Gradle Plugin
-  + Maven Plugin improvements for Docker support
-+ Improvements to notify developers when a event loop thread has been blocked
-+ Enhancements to HttpClient to support request / response binding
-+ Bug Fixes, API Enhancements, Module Updates
+## Micronaut v2.3.0
+
++ Maven Plugin Improvements
++ Type Arguments Annotation Metadata
++ Introspection Executable Methods and Immutability Improvements
++ Support for JMS
++ Locale Resolution Solution
++ Host Resolution Improvements
++ Multitenancy Moved to its [own repo](https://github.com/micronaut-projects/micronaut-multitenancy)
++ Startup Banner
++ Module and Dependency Upgrades
 
 ## Micronaut v2.2.0
 
@@ -23,14 +23,15 @@
 + Gradle Plugin improvement to support testing with native images
 + Module and Dependency Upgrades
 
-## Micronaut v2.3.0
+## Micronaut v2.1.0
 
-+ Maven Plugin Improvements
-+ Type Arguments Annotation Metadata
-+ Introspection Executable Methods and Immutability Improvements
-+ Support for JMS
-+ Locale Resolution Solution
-+ Host Resolution Improvements
-+ Multitenancy Moved to its [own repo](https://github.com/micronaut-projects/micronaut-multitenancy)
-+ Startup Banner
-+ Module and Dependency Upgrades
++ Oracle Cloud Function Support
++ Google Cloud Pub/Sub Support
++ Support for Kotlin 1.4
++ Kotlin Projects Generated with Micronaut Starter will use Kotest
++ Build system enhancements
+  + New Gradle Plugin
+  + Maven Plugin improvements for Docker support
++ Improvements to notify developers when a event loop thread has been blocked
++ Enhancements to HttpClient to support request / response binding
++ Bug Fixes, API Enhancements, Module Updates
