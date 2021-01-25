@@ -1,4 +1,4 @@
-## Micronaut v2.3.0
+## Micronaut v2.3.0 (Jan 22, 2021)
 
 + Maven Plugin Improvements
 + Type Arguments Annotation Metadata
@@ -10,7 +10,7 @@
 + Startup Banner
 + Module and Dependency Upgrades
 
-## Micronaut v2.2.0
+## Micronaut v2.2.0 (Nov 19, 2020)
 
 + New Maven Plugin for Building Docker/Native Images
 + Push to Github in Micronaut Launch
@@ -23,7 +23,7 @@
 + Gradle Plugin improvement to support testing with native images
 + Module and Dependency Upgrades
 
-## Micronaut v2.1.0
+## Micronaut v2.1.0 (Oct 1, 2020)
 
 + Oracle Cloud Function Support
 + Google Cloud Pub/Sub Support
