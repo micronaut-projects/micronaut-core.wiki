@@ -3,7 +3,6 @@
 ## Attendees
 
 + Burt Beckwith
-+ Sergio del Amo Caballero
 + James Kleeh
 + Iván López
 + Álvaro Sánchez-Mariscal
