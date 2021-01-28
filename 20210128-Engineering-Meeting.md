@@ -56,8 +56,8 @@
 + Working on the cloud integration for starter
   + Added retry on a number of those cloud tests and things seem to be passing
   + Some of these integration tests we generate a project and then build it with a test task and we get a failure because things timeout pulling from Maven central
-+ Discovered a problem with Flowable where there if the emitter onError method is invoked to throw an exception we are getting a status of OK and the exception message is an empty body.
-  + Created a simple Spock test to replicate it and created an issue for it
++ Discovered a problem with Flowable where if the emitter onError method is invoked to throw an exception we are getting an erroneous status of OK and the exception message is "Empty body".
+  + Created a simple Spock test to replicate it and created an issue for it (#4862)
   + **Graeme**: This is a known issues with HTTP 1.1.  Basically the first thing we do is send the response headers so if something fails midstream there isn't much we can do about it
   + **James**: This is a bit different as there are no items returned from the Flowable.  I think the issue is it is committing the response headers before anything is sent at all
   + **Graeme**: That sounds like a bug
