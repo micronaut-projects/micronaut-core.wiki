@@ -33,8 +33,8 @@
 | --- | --- | --- | --- |
 | MongoDB | S | Álvaro | Iván |
 | Neo4J | S | Iván | Álvaro |
-| Redis | S | Sergio | Palo |
-| SQL/JDBC | M | Palo | Sergio |
+| [Redis](https://github.com/micronaut-projects/micronaut-redis) | S | Sergio | Palo |
+| [SQL/JDBC](https://github.com/micronaut-projects/micronaut-sql) | M | Palo | Sergio |
 | Cassandra | S | Iván | Álvaro |
 
 ### DB Migration
@@ -69,12 +69,12 @@
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
-| AWS | L | Sergio | Palo |
+| [AWS](https://github.com/micronaut-projects/micronaut-aws) | L | Sergio | Palo |
 | Azure | M | Sergio | Graeme |
 | GCP | L | Álvaro | Community |
-| Kubernetes | L | Palo | Álvaro |
+| [Kubernetes](https://github.com/micronaut-projects/micronaut-kubernetes) | L | Palo | Álvaro |
 | Discovery Client | M | Iván | Graeme |
-| Oracle Cloud | M | Graeme | Palo |
+| [Oracle Cloud](https://github.com/micronaut-projects/micronaut-oracle-cloud) | M | Graeme | Palo |
 
 ### Messaging
 
