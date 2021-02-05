@@ -5,7 +5,7 @@
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
 | Core | L | Graeme | James |
-| Test | M | Ivan | Graeme |
+| Test | M | Iván | Graeme |
 | Data | L | Graeme | Dennis |
 | Security | M | Sergio | James
 
@@ -13,17 +13,17 @@
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
-| Maven Plugin | S | Alvaro | Graeme |
-| Gradle Plugin | S | Graeme | Alvaro |
-| Build Project | S | Alvaro | Graeme |
+| Maven Plugin | S | Álvaro | Graeme |
+| Gradle Plugin | S | Graeme | Álvaro |
+| Build Project | S | Álvaro | Graeme |
 
 ## Key Infrastructure
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
 | Starter | L | All | |
-| GraalVM Test Suite | M | Ivan | |
-| Launch UI | S | Ivan | Jason |
+| GraalVM Test Suite | M | Iván | |
+| Launch UI | S | Iván | Jason |
 
 ## Modules
 
@@ -31,36 +31,36 @@
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
-| MongoDB | S | Alvaro | Ivan |
-| Neo4J | S | Ivan | Alvaro |
+| MongoDB | S | Álvaro | Iván |
+| Neo4J | S | Iván | Álvaro |
 | Redis | S | Sergio | Palo |
 | SQL/JDBC | M | Palo | Sergio |
-| Cassandra | S | Ivan | Alvaro |
+| Cassandra | S | Iván | Álvaro |
 
 ### DB Migration
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
-| Flyway | S | Ivan | James |
-| Liquibase | S | Ivan | Graeme |
+| Flyway | S | Iván | James |
+| Liquibase | S | Iván | Graeme |
 
 ### Analytics
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
-| Micrometer | M | Alvaro | Graeme |
-| JMX | S | James | Ivan |
+| Micrometer | M | Álvaro | Graeme |
+| JMX | S | James | Iván |
 | ElasticSearch | S | Sergio | Burt |
 
 ### API
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
-| GRPC | M | Graeme | Alvaro |
-| GraphQL | M | Community | Ivan |
+| GRPC | M | Graeme | Álvaro |
+| GraphQL | M | Community | Iván |
 | JAX-RS | S | Graeme | Sergio |
-| Jackson XML | S | James | Ivan |
-| OpenAPI | L | Alvaro | Graeme |
+| Jackson XML | S | James | Iván |
+| OpenAPI | L | Álvaro | Graeme |
 | Servlet | M | Graeme | Sergio |
 | Spring | M | Graeme | James |
 | Multitenancy | S | Sergio | James |
@@ -71,9 +71,9 @@
 | --- | --- | --- | --- |
 | AWS | L | Sergio | Palo |
 | Azure | M | Sergio | Graeme |
-| GCP | L | Alvaro | Community |
-| Kubernetes | L | Palo | Alvaro |
-| Discovery Client | M | Ivan | Graeme |
+| GCP | L | Álvaro | Community |
+| Kubernetes | L | Palo | Álvaro |
+| Discovery Client | M | Iván | Graeme |
 | Oracle Cloud | M | Graeme | Palo |
 
 ### Messaging
@@ -81,9 +81,9 @@
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
 | Kafka | L | Burt | Graeme |
-| RabbitMQ | S | James | Ivan |
-| Nats | S | Community | Alvaro |
-| MQTT | S | James | Ivan |
+| RabbitMQ | S | James | Iván |
+| Nats | S | Community | Álvaro |
+| MQTT | S | James | Iván |
 | JMS | M | Community | Burt |
 
 ### Languages
@@ -91,36 +91,36 @@
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
 | Kotlin | S | Sergio | James |
-| Groovy | S | Alvaro | James |
+| Groovy | S | Álvaro | James |
 
 ### Views
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
-| RSS | S | Sergio | Ivan |
+| RSS | S | Sergio | Iván |
 | View | S | Sergio | Graeme |
 
 ### Misc
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
-| Cache | M | Alvaro | James |
-| Picocli | S | Ivan | Sergio |
-| Acme | S | Community | Alvaro |
+| Cache | M | Álvaro | James |
+| Picocli | S | Iván | Sergio |
+| Acme | S | Community | Álvaro |
 | Hibernate Validator | S | Sergio | Graeme |
 
 ### Reactive
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
-| RxJava 3 | S | Sergio | Ivan |
-| Reactor | S | Ivan | Sergio |
+| RxJava 3 | S | Sergio | Iván |
+| Reactor | S | Iván | Sergio |
 
 ### WIP
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
-| Ignite | | Community | Alvaro |
+| Ignite | | Community | Álvaro |
 | Chatbots | | | |
 | Pulsar | | Burt | |
 
