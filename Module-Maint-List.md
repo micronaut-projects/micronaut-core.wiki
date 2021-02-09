@@ -66,7 +66,7 @@
 | [GraphQL](https://github.com/micronaut-projects/micronaut-graphql) | M | Community | Iván |
 | [JAX-RS](https://github.com/micronaut-projects/micronaut-jaxrs) | S | Graeme | Sergio |
 | [Jackson XML](https://github.com/micronaut-projects/micronaut-jackson-xml) | S | James | Iván |
-| [OpenAPI](https://github.com/micronaut-projects/micronaut-openapi) | L | Álvaro | Graeme |
+| [OpenAPI](https://github.com/micronaut-projects/micronaut-openapi) | L | Iván | Graeme |
 | [Servlet](https://github.com/micronaut-projects/micronaut-servlet) | M | Graeme | Sergio |
 | [Spring](https://github.com/micronaut-projects/micronaut-spring) | M | Burt | James |
 | [Multitenancy](https://github.com/micronaut-projects/micronaut-multitenancy) | S | Sergio | James |
