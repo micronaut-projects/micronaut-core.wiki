@@ -17,9 +17,9 @@
 | Maven Plugin | S | Álvaro | Graeme |
 | Gradle Plugin | S | Graeme | Álvaro |
 | Build Project | S | Álvaro | Graeme |
-| GitHub Actions | | | |
-| Project Template | | | |
-| GitHub Pages Deploy Action | | | |
+| GitHub Actions | S | Iván | |
+| Project Template | S | Iván | |
+| GitHub Pages Deploy Action | S | Iván | |
 
 ## Key Infrastructure
 
