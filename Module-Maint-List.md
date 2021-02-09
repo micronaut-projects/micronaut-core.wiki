@@ -37,8 +37,8 @@
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
-| [MongoDB](https://github.com/micronaut-projects/micronaut-mongodb) | S | Álvaro | Iván |
-| [Neo4J](https://github.com/micronaut-projects/micronaut-neo4j) | S | Iván | Álvaro |
+| [MongoDB](https://github.com/micronaut-projects/micronaut-mongodb) | S | Burt | Iván |
+| [Neo4J](https://github.com/micronaut-projects/micronaut-neo4j) | S | Burt | Álvaro |
 | [Redis](https://github.com/micronaut-projects/micronaut-redis) | S | Sergio | Palo |
 | [SQL/JDBC](https://github.com/micronaut-projects/micronaut-sql) | M | Palo | Sergio |
 | [Cassandra](https://github.com/micronaut-projects/micronaut-cassandra) | S | Iván | Álvaro |
@@ -55,7 +55,7 @@
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
 | [Micrometer](https://github.com/micronaut-projects/micronaut-micrometer) | M | Álvaro | Graeme |
-| [JMX](https://github.com/micronaut-projects/micronaut-jmx) | S | James | Iván |
+| [JMX](https://github.com/micronaut-projects/micronaut-jmx) | S | Burt | Iván |
 | [ElasticSearch](https://github.com/micronaut-projects/micronaut-elasticsearch) | S | Sergio | Burt |
 
 ### API
@@ -68,7 +68,7 @@
 | [Jackson XML](https://github.com/micronaut-projects/micronaut-jackson-xml) | S | James | Iván |
 | [OpenAPI](https://github.com/micronaut-projects/micronaut-openapi) | L | Álvaro | Graeme |
 | [Servlet](https://github.com/micronaut-projects/micronaut-servlet) | M | Graeme | Sergio |
-| [Spring](https://github.com/micronaut-projects/micronaut-spring) | M | Graeme | James |
+| [Spring](https://github.com/micronaut-projects/micronaut-spring) | M | Burt | James |
 | [Multitenancy](https://github.com/micronaut-projects/micronaut-multitenancy) | S | Sergio | James |
 
 ### Cloud
@@ -87,7 +87,7 @@
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
 | [Kafka](https://github.com/micronaut-projects/micronaut-kafka) | L | Burt | Graeme |
-| [RabbitMQ](https://github.com/micronaut-projects/micronaut-rabbitmq) | S | James | Iván |
+| [RabbitMQ](https://github.com/micronaut-projects/micronaut-rabbitmq) | S | Burt | Iván |
 | [Nats](https://github.com/micronaut-projects/micronaut-nats) | S | Community | Álvaro |
 | [MQTT](https://github.com/micronaut-projects/micronaut-mqtt) | S | James | Iván |
 | [JMS](https://github.com/micronaut-projects/micronaut-jms) | M | Community | Burt |
@@ -97,23 +97,23 @@
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
 | [Kotlin](https://github.com/micronaut-projects/micronaut-kotlin) | S | Sergio | James |
-| [Groovy](https://github.com/micronaut-projects/micronaut-groovy) | S | Álvaro | James |
+| [Groovy](https://github.com/micronaut-projects/micronaut-groovy) | S | Burt | James |
 
 ### Views
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
-| [RSS](https://github.com/micronaut-projects/micronaut-rss) | S | Sergio | Iván |
+| [RSS](https://github.com/micronaut-projects/micronaut-rss) | S | Burt | Iván |
 | [Views](https://github.com/micronaut-projects/micronaut-views) | S | Sergio | Graeme |
 
 ### Misc
 
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
-| [Cache](https://github.com/micronaut-projects/micronaut-cache) | M | Álvaro | James |
+| [Cache](https://github.com/micronaut-projects/micronaut-cache) | M | Burt | James |
 | [Picocli](https://github.com/micronaut-projects/micronaut-picocli) | S | Iván | Sergio |
 | [Acme](https://github.com/micronaut-projects/micronaut-acme) | S | Community | Álvaro |
-| [Hibernate Validator](https://github.com/micronaut-projects/micronaut-hibernate-validator) | S | Sergio | Graeme |
+| [Hibernate Validator](https://github.com/micronaut-projects/micronaut-hibernate-validator) | S | Burt | Graeme |
 
 ### Reactive
 
