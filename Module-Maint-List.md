@@ -7,7 +7,8 @@
 | Core | L | Graeme | James |
 | Test | M | Iván | Graeme |
 | Data | L | Graeme | Dennis |
-| Security | M | Sergio | James
+| Security | M | Sergio | James |
+| Docs | | | |
 
 ## Build
 
@@ -16,6 +17,9 @@
 | Maven Plugin | S | Álvaro | Graeme |
 | Gradle Plugin | S | Graeme | Álvaro |
 | Build Project | S | Álvaro | Graeme |
+| GitHub Actions | | | |
+| Project Template | | | |
+| GitHub Pages Deploy Action | | | |
 
 ## Key Infrastructure
 
