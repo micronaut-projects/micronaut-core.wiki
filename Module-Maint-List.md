@@ -28,7 +28,7 @@
 | Name | Weight | Primary | Secondary |
 | --- | --- | --- | --- |
 | [Starter](https://github.com/micronaut-projects/micronaut-starter) | L | All | |
-| GraalVM Test Suite | M | Iván | |
+| GraalVM Test Suite ([apps](https://github.com/micronaut-graal-tests) & [CI](https://gitlab.com/micronaut-projects/micronaut-graal-tests/)) | M | Iván | |
 | [Launch UI](https://github.com/micronaut-projects/micronaut-starter-ui/) | S | Iván | Jason |
 
 ## Modules
