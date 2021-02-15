@@ -63,7 +63,7 @@
 + **Graeme**: I think that I would like to get it into 2.4 and a way to ease the upgrade challenge would be to update the build plugins to include it
 + **James**: I don't really like the idea of changing the build plugins for that
 + **Graeme**: I also want to point out that we tried to remove it in a previous release but it was still being pulled in transitively
-+ **Sergio**: In the starter we were using Javax Mutable annotation and that is no longer available
++ **Sergio**: In the starter we were using Javax Immutable annotation and that is no longer available
 + **Sergio**: If we consider the licensing issue as a bug, then we can fix it
 + **James**: Semantic versioning doesn't care if a breaking change is due to a bug fix or not
 + **Álvaro**: It has to be fixed in a backwards-compatible way
