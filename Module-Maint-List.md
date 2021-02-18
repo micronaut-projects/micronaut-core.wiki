@@ -130,3 +130,4 @@
 | Chatbots | | | |
 | [Pulsar](https://github.com/micronaut-projects/micronaut-pulsar) | | Burt | |
 | [Camel](https://github.com/micronaut-projects/micronaut-camel)  | | Burt | |
+| [Coherence](https://github.com/micronaut-projects/micronaut-coherence)  | | Oracle | |
