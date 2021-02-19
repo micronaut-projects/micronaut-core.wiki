@@ -42,6 +42,7 @@
 | [Redis](https://github.com/micronaut-projects/micronaut-redis) | S | Sergio | Palo |
 | [SQL/JDBC](https://github.com/micronaut-projects/micronaut-sql) | M | Palo | Sergio |
 | [Cassandra](https://github.com/micronaut-projects/micronaut-cassandra) | S | Iván | James |
+| [R2DBC](https://github.com/micronaut-projects/micronaut-r2dbc) | M | Graeme |  |
 
 ### DB Migration
 
