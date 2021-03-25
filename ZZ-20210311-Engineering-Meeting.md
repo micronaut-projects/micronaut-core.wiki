@@ -29,7 +29,7 @@
 + I have been working on Security and AWS.  I'm going to try to go through my modules
 + I would like to try to add Maven plugin support to starter
 
-#### Ivan
+#### Iván
 + I have continued migrating the guides
 + I created the Geb feature in the guides and Sergio merged it
 + Now I'm working on one that creates and uploads an Excel file
@@ -54,7 +54,7 @@
 + I was working on the data project so I'm fixing a number of issues there
 + Current PR adds fixes for join tables and join columns in JDBC
 + I would like to take a look at the reflection warning that is only in Maven and not in Gradle
-  + **Ivan**: Yeah I don't know if that is because of our Maven plugin or if Maven just complains about more things
+  + **Iván**: Yeah I don't know if that is because of our Maven plugin or if Maven just complains about more things
   + **Denis**: I thought it would be in Gradle too, but I wasn't able to see it
 
 #### James
