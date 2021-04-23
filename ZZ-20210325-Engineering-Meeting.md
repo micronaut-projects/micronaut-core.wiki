@@ -29,7 +29,7 @@
 + I will have a PR soon that removes almost all of the deprecated items
   + There are a few things that I'll keep for the time being because they are being used in other places
 
-### Ivan
+### Iván
 + Reported an issue for the Introspected item we discussed a few days ago
 + Sergio created a LDAP application with Java 11, but it fails with a strange error with Java 8 with native image
   + I reported an issue on the GraalVM side for this
@@ -69,7 +69,6 @@
     + **James**: There are cases when you have a list of things and there is no good reason to inject just one of them.
     + **Sergio**: Originally in Micronaut 1, we were just injecting the first one we found
     + **James**: This will be a little better in that it will at least be deterministic
-
 
 ## @Any Annotation
 + **James**: I wanted to discuss the `@Any` annotation as a group
