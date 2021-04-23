@@ -71,6 +71,7 @@
 | [Servlet](https://github.com/micronaut-projects/micronaut-servlet) | M | Graeme | Sergio |
 | [Spring](https://github.com/micronaut-projects/micronaut-spring) | M | Burt | James |
 | [Multitenancy](https://github.com/micronaut-projects/micronaut-multitenancy) | S | Sergio | James |
+| [Problem JSON](https://github.com/micronaut-projects/micronaut-problem-json) | S | Sergio | James |
 
 ### Cloud
 
