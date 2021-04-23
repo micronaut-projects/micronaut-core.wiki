@@ -15,7 +15,7 @@
 
 ### Current Development Activities
 
-### James
+#### James
 + Continuing removing deprecated things in Micronaut 3
 + Discovered an issue with WebSockets but having issues recreating it in a test
   + Original web socket implementation doesn't accept messages on multiple frames
@@ -29,7 +29,7 @@
 + I will have a PR soon that removes almost all of the deprecated items
   + There are a few things that I'll keep for the time being because they are being used in other places
 
-### Iván
+#### Iván
 + Reported an issue for the Introspected item we discussed a few days ago
 + Sergio created a LDAP application with Java 11, but it fails with a strange error with Java 8 with native image
   + I reported an issue on the GraalVM side for this
@@ -42,13 +42,13 @@
   + **Graeme**: I don't think this necessarily needs to be a whole new plugin
   + **James**: Given we already have a Graal plugin, I think it makes sense to put this there
 
-### Sergio
+#### Sergio
 + Worked on the views module
   + Soy template integration
   + There is another PR from someone involved with Soy that removes methods from the public interface, and we cannot merge it as it is a breaking change
   + Also, we have documentation from Soy in our Micronaut documentation that I don't think we should have
 
-### Graeme
+#### Graeme
 + Working on constructor interceptors right now
   + **James**: As in the ability to apply AOP advice to constructors?
   + **Graeme**: Right
@@ -70,7 +70,7 @@
     + **Sergio**: Originally in Micronaut 1, we were just injecting the first one we found
     + **James**: This will be a little better in that it will at least be deterministic
 
-## @Any Annotation
+### @Any Annotation
 + **James**: I wanted to discuss the `@Any` annotation as a group
 + **Graeme**: The purpose is when you want to inject something without worrying about a no bean exception or a multiple bean exception
   + **Graeme**: According to CDI if there are multiple candidates it still follows priority
