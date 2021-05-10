@@ -21,7 +21,7 @@
 + Looking into bug on Starter Analytics where we aren't getting analytics for JDK 15 applications
 + Working with Netty folks on an issue that has come up since we upgraded Netty versions
   + They have proposed a fix that I am going to try out today
-  + **Ivan**: If it works, can we wait to merge until I try it with GraalVM?
+  + **Iván**: If it works, can we wait to merge until I try it with GraalVM?
   + **James**: Assuming that it works we will need to wait for a Netty release anyway
 + Working on other bugfixes
 + I have a PR out there for InputStream support
@@ -46,7 +46,7 @@
   + Created some abstractions and sharing some logic with jdbc
   + Working on some failing tests
 
-#### Ivan
+#### Iván
 + Reviewing some guides PRs
 + Yesterday I fixed the issue with the gradle plugin
   + I've started working on the same issue on the Maven plugin but I think on Maven we will not be able to do it automatically
