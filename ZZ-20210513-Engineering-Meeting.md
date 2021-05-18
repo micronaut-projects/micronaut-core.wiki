@@ -27,7 +27,7 @@
 #### Burt
 + Working on guides with Oracle Cloud
 
-#### Ivan
+#### Iván
 + Updated GraalVM test suite to jdk 16
 
 #### Matt
