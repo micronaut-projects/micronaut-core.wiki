@@ -57,6 +57,7 @@ you will write:
 ```gradle
 dependencies {
     api libs.jakarta.inject.api
+}
 ```
 
 The `libs.jakarta.inject.api` is declared in a file found at `gradle/libs.versions.toml`.
