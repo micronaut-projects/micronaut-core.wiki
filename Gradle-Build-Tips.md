@@ -1,0 +1,180 @@
+# Micronaut Core and the BOM files
+
+## The BOM file vs version catalogs
+
+### The Micronaut BOM file
+
+The [Micronaut Core project](https://github.com/micronaut-projects/micronaut-core) is special in the sense that it serves as the base dependency for other modules, but also produces a BOM file which is used for dependency management.
+
+A BOM file can be used by both Maven and Gradle builds and allows "driving" dependency versions.
+There are however different behaviors depending on the build tool you're using:
+
+- In Maven, if the BOM is imported in a build (but **not** if used as a parent), the versions of libraries declared in the BOM file would "win" over the versions declared in transitive dependencies. Unfortunately while this works well for simple cases, it's common that Maven users face ordering issues, or that other BOMs conflict with what we would provide.
+- In Gradle, a BOM is considered a "platform" and participates in dependency management conflict resolution like any other dependency: versions declared in the BOM files are considered constraints for resolution, and do not prevent upgrades. They would apply even if no direct dependency uses the library.
+
+Micronaut has historically produced a BOM file which helps users managing dependencies.
+Maven users can "override" dependency versions by changing the value of some properties defined in the BOM.
+Gradle users cannot do this but can override dependency versions by adding additional [strict constraints](https://docs.gradle.org/current/userguide/rich_versions.html).
+
+All in all, the generation of the BOM file is automated in the Micronaut build.
+There are two projects which handle the BOM:
+
+- the [bom](https://github.com/micronaut-projects/micronaut-core/tree/3.0.x/bom) project is the one which generates (and publishes) a BOM file from a model of dependencies we want to include in the BOM. Such dependencies are called _managed dependencies_.
+- the [bom checker](https://github.com/micronaut-projects/micronaut-core/tree/3.0.x/bom-checker) module is responsible for verifying that all dependencies declared in the BOM file are valid. Since a BOM file is nothing but a list of dependencies, it is possible that versions, or even modules declared in this file do not exist. It's the responsibility of this module to validate that it's not the case.
+
+### Version catalogs
+
+Since Gradle 7, Gradle provides an experimental feature called [version catalogs](https://docs.gradle.org/current/userguide/platforms.html#sub:central-declaration-of-dependencies).
+Version catalogs are responsible for standardizing how dependency versions are declared, and shared, within a multi-project build, and can even be shared by different builds.
+This is a drop-in replacement for many different patterns we find in the wild: `dependencies.gradle` files, `ext.fooVersion`, versions declares as static constants in `buildSrc`, ...
+Version catalogs also have the advantage of providing _type-safe accessors_, which is extremely useful for users which use the Kotlin DSL as they would get auto-completion of dependencies in build files.
+
+A version catalog has different semantics than a BOM file (or platform in the Gradle terminology).
+You can read about the differences in the [Gradle documentation](https://docs.gradle.org/current/userguide/platforms.html#sub:platforms-vs-catalog) but in a nutshell, here's a quick summary of the main difference:
+
+- if a user applies a BOM file, all entries of the BOM file participate in dependency resolution. It means that if a library appears in the dependency graph via transitive dependency resolution and that it appears in the BOM, then Gradle would perform conflict resolution between the version in the BOM and the transitive version.
+- in opposite, if a user declares a dependency using a library declared in a catalog, **only that dependency** participates in the resolution. As such, a catalog acts more as a set of recommended versions that you can pick from.
+
+It is, therefore, perfectly legit to use both a BOM _and_ a platform.
+
+## Version catalogs usage in Micronaut Core
+
+### Declaring dependencies in build files
+
+Micronaut Core now uses version catalogs for its own build to declare dependency versions.
+This means a number of things:
+
+While it is possible, you should avoid declaring dependency coordinates directly in a build file. Instead of:
+
+```gradle
+dependencies {
+    api "jakarta.inject:jakarta.inject-api:$jakartaApiVersion"
+}
+```
+
+you will write:
+
+```gradle
+dependencies {
+    api libs.jakarta.inject.api
+```
+
+The `libs.jakarta.inject.api` is declared in a file found at `gradle/libs.versions.toml`.
+This file has two main sections (that we use in this build): the `[versions]` section and the `[libraries]` section.
+By convention, we would declare the dependency above using one entry in the `[versions]` section and one in the `[libraries]` section:
+
+```toml
+[versions]
+# ...
+jakarta-inject-api = ""
+# ...
+
+[libraries]
+# ...
+jakarta-inject-api = { module = "jakarta.inject:jakarta.inject-api", version.ref = "jakarta-inject-api" }
+# ...
+```
+
+Separating the two allows _sharing version numbers between several libraries_.
+Note how the dashed notation is converted to dots in the Gradle build file.
+The hierarchy which is built with those dashes allow grouping dependencies together in semantic ways and make it easier to discover via code completion.
+
+### Managed vs non-managed dependencies
+
+We saw that Micronaut _generates_ a BOM file from dependency metadata.
+Actually, the source of truth for dependencies which should appear in the BOM file is the version catalog.
+Therefore, we make the difference between two kinds of dependencies:
+
+- "managed" dependencies are dependencies which should participate in the BOM file. In the catalog file, such dependencies (and their versions) **must** have an alias which starts with `managed-`. For example:
+
+```toml
+[versions]
+# ...
+managed-paho-v3 = "1.2.5"
+# ...
+[libraries]
+# ...
+managed-paho-v3 = { module = "org.eclipse.paho:org.eclipse.paho.client.mqttv3", version.ref = "managed-paho-v3" }
+# ...
+```
+
+and in the build file:
+
+```gradle
+implementation libs.managed.paho.v3
+```
+
+- "internal" dependencies are non managed and can use any other prefix.
+
+Gradle will use this information to infer what to put in the BOM.
+
+Therefore, if you need to add a dependency, you should ask yourself whether it should appear in the BOM, in which case it should be managed or not.
+
+### Generated version catalog
+
+The following feature is experimental.
+
+In addition to the BOM, Micronaut also _generates a version catalog_ which will be published alongside the BOM.
+This version catalog is feeded with the same data as the BOM file, but instead of generating a BOM, it's a catalog.
+This provides a number of advantages for Gradle users of Micronaut:
+
+- they can consume the BOM file, but in addition, use the catalog to declare dependencies
+- they can override versions declared in the catalog
+
+A library which alias starts with `managed-` in the Micronaut core internal catalog, ends up published _without_ the `managed-` part in the user consumable catalog. For example, for the paho example above, the generated catalog would contain:
+
+```toml
+[versions]
+# ...
+paho-v3 = "1.2.5"
+# ...
+[libraries]
+# ...
+paho-v3 = { module = "org.eclipse.paho:org.eclipse.paho.client.mqttv3", version.ref = "paho-v3" }
+# ...
+```
+
+A user wanting to consume this catalog would declare it in their settings file:
+
+```gradle
+dependencyResolutionManagement {
+    versionCatalogs {
+        create("mn") { // "mn" is a name we chose to namespace the imported Micronaut catalog
+             from("io.micronaut:micronaut-bom:3.1.0")
+        }
+    }
+}
+```
+
+and then they can use it in their build files like this:
+
+```gradle
+implementation mn.paho.v3 // "mn" comes from the name declared in settings
+```
+
+If a user wants to override the version found in the catalog, they have 2 options:
+
+To override the version for _all application sites_ (that is to say in any build file in their project):
+
+```gradle
+dependencyResolutionManagement {
+    versionCatalogs {
+        create("mn") { // "mn" is a name we chose to namespace the imported Micronaut catalog
+             from("io.micronaut:micronaut-bom:3.1.0")
+             version("paho-v3", "1.2.4")
+        }
+    }
+}
+```
+
+Alternatively, on a single dependency declaration:
+
+```gradle
+implementation(mn.paho.v3) {
+    version {
+        require '1.2.4'
+    }
+}
+```
+
+It's important to understand that if a user applies both the BOM _and_ the catalog, overriding the versions in the catalog will have no effect unless there's a direct dependency declared.
