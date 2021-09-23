@@ -19,13 +19,13 @@ Applicable labels:
 Applicable labels:
 
 - `type: dependency-upgrade` **minor dependency upgrades**
-- `type: enhacement`
+- `type: enhancement`
 
-##  When does a module upgrade to a mayor version? 
+##  When does a module upgrade to a major version? 
 
 - When you make incompatible API changes.
 
 Applicable labels:
 
-- `type: dependency-upgrade` **mayor dependency upgrades**
+- `type: dependency-upgrade` **major dependency upgrades**
 - `type: breaking`
