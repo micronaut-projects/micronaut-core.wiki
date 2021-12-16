@@ -17,4 +17,4 @@ After all changes relevant to the release are made do the following to do a rele
 13. Update https://github.com/micronaut-projects/micronaut-guides/blob/master/version.txt and send a new PR
 14. Verify https://micronaut.io/docs/ shows the latest release
 15. If applicable, publish the blog post and tweet about the release
-16. When releasing a minor or major version, create the new branch in both `micronaut-core` and `starter` making sure that `projectVersion` and `micronautVersion` is correct in both cases. Then push the branches to publish the new snapshots.
+16. When releasing a minor or major version, create the new branch in both `micronaut-core` and `micronaut-starter` making sure that `projectVersion` and `micronautVersion` is correct in both cases. Then push the branches to publish the new snapshots
