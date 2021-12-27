@@ -2,6 +2,7 @@ The Core Micronaut Team regularly meets to discuss current activities around the
 
 ## Meeting Notes
 
++ [June 8th, 2021](ZZ-20210608-Engineering-Meeting)
 + [June 1st, 2021](ZZ-20210601-Engineering-Meeting)
 + [May 27th, 2021](ZZ-20210527-Engineering-Meeting)
 + [May 25th, 2021](ZZ-20210525-Engineering-Meeting)
