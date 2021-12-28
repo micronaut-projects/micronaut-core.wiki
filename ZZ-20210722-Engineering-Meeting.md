@@ -5,7 +5,7 @@
 + Sergio del Amo Caballero
 + Andriy Dmytruk
 + James Kleeh
-* Jonas Konrad
++ Jonas Konrad
 + Iván López
 + Graeme Rocher
 + Jason Schindler

@@ -7,7 +7,7 @@
 + Andriy Dmytruk
 + Pavol Gressa
 + James Kleeh
-* Jonas Konrad
++ Jonas Konrad
 + Iván López
 + Matthew Moss
 + Graeme Rocher

@@ -4,7 +4,7 @@
 
 + Burt Beckwith
 + Andriy Dmytruk
-* Jonas Konrad
++ Jonas Konrad
 + Iván López
 + Graeme Rocher
 + Jason Schindler

@@ -6,7 +6,7 @@
 + Cédric Champeau
 + Andriy Dmytruk
 + James Kleeh
-* Jonas Konrad
++ Jonas Konrad
 + Iván López
 + Matthew Moss
 + Jason Schindler

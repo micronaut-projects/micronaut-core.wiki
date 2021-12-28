@@ -5,7 +5,7 @@
 + Burt Beckwith
 + Andriy Dmytruk
 + James Kleeh
-* Jonas Konrad
++ Jonas Konrad
 + Jason Schindler
 + Denis Stepanov
 
