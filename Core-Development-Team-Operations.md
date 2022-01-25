@@ -39,7 +39,7 @@ The panel is composed of two primary members and one tie-breaking member.  All m
 
 ##### Tie-Breaking Member
 
-+ (In the process of being identified)
++ Venkat Subramaniam
 
 ## Major Framework Software Changes
 
@@ -88,6 +88,7 @@ If the votes from primary members of the Framework Development Leadership Panel 
 
 |Version |Date               |Change Description               |
 |--------|-------------------|---------------------------------|
+|1.0.1   |January 25th, 2022 |Added Venkat to FDLP             |
 |1.0.0   |January 14th, 2022 |Approved by BOD with no changes  |
 |1.0.0.M1|November 16th, 2021|Initial document                 |
 
