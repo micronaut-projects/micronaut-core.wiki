@@ -1,5 +1,5 @@
 # Micronaut Framework Core Development Team Operations
-Version 1.0.0
+Version 1.0.1
 
 ## Micronaut Framework Software Contribution Levels
 
