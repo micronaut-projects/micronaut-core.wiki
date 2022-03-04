@@ -18,3 +18,4 @@ After all changes relevant to the release are made do the following to do a rele
 14. Verify https://micronaut.io/docs/ shows the latest release
 15. If applicable, publish the blog post and tweet about the release
 16. When releasing a minor or major version, create the new branch in both `micronaut-core` and `micronaut-starter` making sure that `projectVersion` and `micronautVersion` is correct in both cases. Then push the branches to publish the new snapshots
+17. Update the Micronaut Version in the [GraalVM test projects](https://github.com/micronaut-graal-tests/) using the [scripts](https://gitlab.com/micronaut-projects/upgrade-micronaut-version/). For example, if `3.3.4` is released, the following command updates the test applications to use `3.3.5-SNAPSHOT`. `./upgrade-micronaut-version.sh 3.3.x 3.3.4 3.3.5`. Moreover, update the test projects using the scripts if Shade, Micronaut Build Plugin, or Micronaut Data have newer versions. 
