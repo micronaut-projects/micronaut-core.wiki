@@ -20,7 +20,8 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 - [ ] If patch Release, verify [Github Action Test SNAPSHOT passed](https://github.com/micronaut-projects/micronaut-guides/actions/workflows/snapshot.yml) 
 
 ### Core 
-- [ ] Review release [Milestone](https://github.com/micronaut-projects/micronaut-core/milestones). Reschedule unfinished issues. 
+- [ ] Review release [Milestone](https://github.com/micronaut-projects/micronaut-core/milestones). Reschedule unfinished issues.
+- [ ] Refresh versions (if applicable) in [micronaut-parent](https://github.com/micronaut-projects/micronaut-core/blob/3.4.x/parent/build.gradle).
 - [ ] [Fill what's new documentation section for the Release](https://github.com/micronaut-projects/micronaut-core/blob/3.3.x/src/main/docs/guide/introduction/whatsNew.adoc).
 - [ ] Merge up any prior branch if applicable in micronaut-core
 - [ ] Wait until the build passes and it publishes the snapshot. 
