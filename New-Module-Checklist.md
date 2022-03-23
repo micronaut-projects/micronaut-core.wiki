@@ -1,4 +1,4 @@
-- Use [Project template](https://github.com/micronaut-projects/micronaut-project-template) to create a new repository.
-- Prefix the repository with `micronaut-`.  
-- Add the [project to file sync](https://github.com/micronaut-projects/micronaut-project-template/blob/master/.github/workflows/files-sync.yml#L14) without the `micronaut-` prefix. 
-- Add the module to [management](https://github.com/micronaut-projects/management/blob/master/repos.auto.tfvars) repository. 
+- [ ] Use [Project template](https://github.com/micronaut-projects/micronaut-project-template) to create a new repository.
+- [ ] Prefix the repository with `micronaut-`.  
+- [ ] Add the [project to file sync](https://github.com/micronaut-projects/micronaut-project-template/blob/master/.github/workflows/files-sync.yml#L14) without the `micronaut-` prefix. 
+- [ ] Add the module to [management](https://github.com/micronaut-projects/management/blob/master/repos.auto.tfvars) repository. 
