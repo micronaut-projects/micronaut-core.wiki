@@ -91,7 +91,12 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 - [ ] Merge PR, updating every guide to the latest version once the Guides Finish building.
 ---
 
-### Minor Release Changes for GraalVM Test Suite 
+### GraalVM Test Suite 
+
+- [] Branch need to point to next patch snapshot. For example if you release 3.4.0. you should run: `./upgrade-micronaut-version.sh 3.4.x 3.4.0 3.4.1`. Script found in Gitlab: `micronaut-projects/upgrade-micronaut-version`
+
+
+## Minor Release Changes for GraalVM Test Suite 
 
 The following tasks are necessary if the released version is a new minor. 
 
