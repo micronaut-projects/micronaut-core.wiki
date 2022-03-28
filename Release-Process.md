@@ -65,6 +65,7 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 - [ ] Wait for the [Release Github Action](https://github.com/micronaut-projects/micronaut-starter/actions/workflows/release.yml) to pass.
 - [ ] Update `micronautVersion` in `gradle.properties` of starter to the next snapshot version and push. For example, if you released 3.4.0, set `micronautVersion` to `3.4.1-SNAPSHOT`
 - [ ] If minor, set the [default branch](https://github.com/micronaut-projects/micronaut-starter/settings/branches) to the version released. 
+- [ ] If minor, do a [commit to Publish snapshots](https://github.com/micronaut-projects/micronaut-starter/pull/1132)
 - [ ] If minor, create a new branch for the next minor. For example, if you released `3.4.0`, create a `3.5.x` branch. Set project version to `3.5.0-SNAPSHOT`. Set Micronaut version to `3.5.0-SNAPSHOT`. Push the new branch. 
 
 ## Post Release checklist
