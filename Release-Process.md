@@ -12,7 +12,7 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 - [ ] `./upgrade-gradle-plugin-version.sh`
 - [ ] `./upgrade-micronaut-data-version.sh`
 - [ ] `upgrade-micronaut-version.sh`
-- [ ] `upgrade-shadow-plugin-version.sh`
+- [ ] `upgrade-shadow-plugin-version.sh`. [Gradle Shadow Plugin](https://plugins.gradle.org/plugin/com.github.johnrengelman.shadow)
 
 ### Guides
 
