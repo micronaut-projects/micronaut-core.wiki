@@ -26,7 +26,6 @@
 + Did a new release of the Gradle plugin with bugfixes and we agreed to change the plugin behavior in 3.4 to recognize that we have two different types of functions which makes a difference in the native image that we generate
 + Investigated a number of bugs in the Gradle plugin and native build tools
   + There was a bugfix with spaces in paths for Windows and Linux and then discovered that the same bug exists in the temp directory
-  + There will
 + One problem with native build tools is the way we release is taking longer that I would like
 + I've done some triaging of the Micronaut Gradle Plugin bugs in GitHub issues
 
