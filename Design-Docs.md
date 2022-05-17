@@ -2,4 +2,4 @@ Under this section you will find design documents for features which are either 
 
 ## Design documents
 
-+ [Test resources support](ZZ-Spec-Test-Resources-Support.md)
++ [Test resources support](ZZ-Spec-Test-Resources-Support)
