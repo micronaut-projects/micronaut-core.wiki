@@ -212,3 +212,10 @@ Then when the 2d property is read, we already have the value in memory so we can
 
 Alternatively, we can say that only a _single_ missing property can trigger the server to be spawned.
 The problem with this approach is that there may be cases where the values of the properties cannot be determined independently of each other.
+
+#### Implementation considerations
+
+This section simply lists several implementation ideas to take into consideration.
+
+- Security: the proxy should only accept connections from `localhost` and accept connections from clients using a generated token at application startup
+- Use without proxy: ideally, the "server" components should be loadable directly in a Micronaut app, in case folks don't want to rely on a proxy. The lifecycle can be handled by `PropertyExpressionResolver` via `AutoCloseable`.
