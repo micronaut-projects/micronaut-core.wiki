@@ -1,7 +1,7 @@
-## Test resources support
-
 This document describes how to add test resources support to the Micronaut Framework.
 Initially, the scope was to add [Testcontainers](https://www.testcontainers.org/) support to Micronaut but conceptually, this document presents a more general approach to test resources.
+
+## Test resources support
 
 ### Purpose
 
