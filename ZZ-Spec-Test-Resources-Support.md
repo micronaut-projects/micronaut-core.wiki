@@ -151,6 +151,8 @@ As a consequence, the resolver injected by the build plugin would be limited to 
 - communicate with an isolated process, triggered by the build plugins, which is in turn responsible for managing the lifecycle of test resources
 - fetch information from the server to determine the value of a property expression
 
+![Sequence diagram](https://mermaid.ink/img/pako:eNqlk0Fu3DAMRa8iaJ3kAEYxq2aVIijQducNLdEzwsiSKlJBBkHuHsqyJ26coot6ZUjvf_KT9os20aLuNOHvgsHgVwfHDFMflDwJMjvjEgRWkJICUr8Is6qaPZGRon-Sa8G-55gw8-V6uMdTjs-Xyv5EauKSDVI73-NSd_H-wLeLvYDNCpsYGFzATOoEwfqVrpFuD4drj528gSXV6zOMZ7gbYmTiDOmu1aBeN-E1aVXP_VapDJCY1BizegJfUMVxa_WpUxtCtWkXGx_exmz0MoOKs-kUscQlBQ29ppw7eKhlm-oxMqrsjieuHa11HuNqN9ugnWV_Cf5lyIdvMZ5buuTL0QVSBhIMfs45IloXjopPMG92Xn4rL3u43QackMECg4Ihlk3btMu4TJYwyFIGMGflgtSfgF0Mi_yfu3qf8Pua_8_xj-3LN9SpEgYfjUyHT1hPvDOzo77RE4q7s_KHvVR1rwWZsNedvFocoXiuvq-CliRjwXvrOGbdjeAJbzQUjj8uweiOc8EVWv7ShXp9A9oYV9M)
+
 ```mermaid
 sequenceDiagram
     participant app as User code
