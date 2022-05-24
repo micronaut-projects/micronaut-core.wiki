@@ -28,10 +28,10 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 
 ### Starter 
 - [ ] Ensure a [micronaut-starter](https://github.com/micronaut-projects/micronaut-starter/) has a branch testing the version to be released. 
+- [ ] Run `./test-lambda.sh`. AWS Account, [AWS CLI](https://aws.amazon.com/cli/) and [AWS CDK](https://aws.amazon.com/cdk/).
 - [ ] Merge up any prior branch if applicable in [micronaut-starter](https://github.com/micronaut-projects/micronaut-starter)
 - [ ] Trigger a build of micronaut-starter using the latest core snapshot to ensure the latest changes are compatible
 - [ ] Wait for the starter build to pass.
-
 
 ### Marketing
 
