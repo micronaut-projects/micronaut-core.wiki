@@ -1,9 +1,5 @@
 ## Pre-Release Checklist
 
-### GraalVM Tests Suite
-
-- [ ] [Verify stable GraalVM Tests pipeline for the Release](https://gitlab.com/micronaut-projects/micronaut-graal-tests/-/pipelines) passes.
-
 #### Align [Micronaut GraalVM test projects](https://github.com/micronaut-graal-tests/). 
 
 They should match the projects generated in stater. Use [bash scripts](https://gitlab.com/micronaut-projects/upgrade-micronaut-version/). 
@@ -13,6 +9,10 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 - [ ] `./upgrade-micronaut-data-version.sh`
 - [ ] `upgrade-micronaut-version.sh`
 - [ ] `upgrade-shadow-plugin-version.sh`. [Gradle Shadow Plugin](https://plugins.gradle.org/plugin/com.github.johnrengelman.shadow)
+
+### GraalVM Tests Suite
+
+- [ ] [Verify stable GraalVM Tests pipeline for the Release](https://gitlab.com/micronaut-projects/micronaut-graal-tests/-/pipelines) passes.
 
 ### Guides
 
