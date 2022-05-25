@@ -21,6 +21,7 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 
 ### Core 
 - [ ] Review release [Milestone](https://github.com/micronaut-projects/micronaut-core/milestones). Reschedule unfinished issues.
+- [ ] Review Project Board. Reschedule unfinished issues to the next project board.
 - [ ] Refresh versions (if applicable) in [micronaut-parent](https://github.com/micronaut-projects/micronaut-core/blob/3.4.x/parent/build.gradle).
 - [ ] [Fill what's new documentation section for the Release](https://github.com/micronaut-projects/micronaut-core/blob/3.3.x/src/main/docs/guide/introduction/whatsNew.adoc).
 - [ ] Merge up any prior branch if applicable in micronaut-core
