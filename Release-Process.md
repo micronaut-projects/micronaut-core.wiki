@@ -81,7 +81,7 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 ## After Core and Starter Release
 
 - [ ] Update [project-template](https://github.com/micronaut-projects/micronaut-project-template). 
-* Set `micronautVersion` to the Release version in `gradle.properties`.
+* Set `micronaut` to the Release version in `gradle/libs.versions.toml`.
 * Set `githubCoreBranch` to the next minor release of Micronaut Framework.
 
 ### Guides
