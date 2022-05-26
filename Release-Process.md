@@ -18,6 +18,7 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 
 - [ ] If minor Release, create a [Guides](https://github.com/micronaut-projects/micronaut-guides) pull request. Set [Micronaut version to the Release version snapshot](https://github.com/micronaut-projects/micronaut-guides/blob/master/version.txt). Verify it passes.  
 - [ ] If patch Release, verify [Github Action Test SNAPSHOT passed](https://github.com/micronaut-projects/micronaut-guides/actions/workflows/snapshot.yml) 
+- [ ] Ensure `micronaut-starter` branch is publishing snapshots correct. Github actions should use the correct branch name. [#1259](https://github.com/micronaut-projects/micronaut-starter/pull/1259) 
 
 ### Core 
 - [ ] Review release [Milestone](https://github.com/micronaut-projects/micronaut-core/milestones). Reschedule unfinished issues.
@@ -65,7 +66,10 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 - [ ] Update `micronautVersion` in `gradle.properties` of starter to the next snapshot version and push. For example, if you released 3.4.0, set `micronautVersion` to `3.4.1-SNAPSHOT`
 - [ ] If minor, set the [default branch](https://github.com/micronaut-projects/micronaut-starter/settings/branches) to the version released. 
 - [ ] If minor, do a [commit to Publish snapshots](https://github.com/micronaut-projects/micronaut-starter/pull/1132)
-- [ ] If minor, create a new branch for the next minor. For example, if you released `3.4.0`, create a `3.5.x` branch. Set project version to `3.5.0-SNAPSHOT`. Set Micronaut version to `3.5.0-SNAPSHOT`. Push the new branch. 
+- [ ] If minor, create a new branch for the next minor. For example, if you released `3.4.0`, create a `3.5.x` branch. 
+* Set project version to `3.5.0-SNAPSHOT`. Set Micronaut version to `3.5.0-SNAPSHOT`. 
+* Update Github actions should use the correct branch name. [#1259](https://github.com/micronaut-projects/micronaut-starter/pull/1259) 
+* Push the new branch. 
 
 ## Post Release checklist
 
