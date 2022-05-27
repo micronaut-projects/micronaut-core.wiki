@@ -126,15 +126,92 @@ One the application is stopped (or test execution is finished), the test contain
 
 ### Implementation proposal
 
-#### Property resolvers
+#### General idea
 
-In order to be able to trigger realization of test resources, the application needs a way to determine values of properties which are missing from configuration.
-This implies the modification of `micronaut-core` to support "property expression resolvers". A `PropertyExpressionResolver`s role is to compute the value of a property expression, if no value is available.
-In the example above, a `PropertyExpressionResolver` can be used to resolve the "bootstrap servers" property.
+An experimental implementation of this design document lives [here](https://github.com/melix/micronaut-test-resources).
+
+Conceptually, the implementation relies on 2 features of Micronaut:
+
+- a `PropertySourceLoader`, which is responsible for listing properties that a test resource resolver can resolve
+- a `PropertyExpressionResolver` (new in Micronaut 3.5), which is capable of resolving a property expression (e.g `${some.property}`) into an actual value
+
+For example, the property source loader will declare the following properties, with the corresponding values:
+
+```yaml
+kafka
+  bootstrap:
+    servers: ${auto.test.resources.kafka.bootstrap.servers}
+```
+
+Then the property _expression_ resolver is responsible for:
+- spawning a test container for Kafka
+- returning the value of the `kafka.bootstrap.servers` property
+
+The level of indirection, `auto.test.resources.kafka.boostrap.servers` which delegates to the property expression resolver is here so that we can _lazily_ resolve values and, for example, only spawn containers on demand, when a bean which needs them is created: it is the resolution of that property which, _as a side effect_, may spawn a test container.
+
+#### Test resource resolvers
+
+While `PropertySourceLoader` and `PropertyExpressionResolver` are the building bricks of this feature, we need a higher level abstraction to support the actual test resources:
+
+A `TestResourceResolver` is responsible for providing a value for a missing property.
+For example, a `TestResourceResolver` may be able to provide a value for the `kafka.bootstrap.servers` property.
+For this, a `TestResourceResolver` needs to:
+
+- describe the properties it is able to resolve
+- describe the properties it _needs_ to be able to resolve
+- describe the property entries it _may need_ to be able to list the properties it can resolve
+
+As such, implementing support for spawning a Kafka container requires implementing a `KafkaTestResourceResolver` which provides all those requirements.
+
+The simplest case is a test resource resolver which doesn't need any other property.
+The Kafka test resource resolver is such an example: the only thing it will do is resolving the `kafka.bootstrap.servers` property.
+Therefore, it will need to provide the following properties:
+
+- resolvable properties: `kafka.bootstrap.servers`
+- required properties: none
+- required property entries: none
+
+In practice, it may be a good idea to provide configuration of the test containers.
+So the Kafka test resource resolver _may_ actually "require" properties to, say, override the default Docker image name:
+
+- resolvable properties: `kafka.bootstrap.servers`
+- required properties: `micronaut.testresources.kafka.image-name`
+- required property entries: none
+
+In which case, when resolving the `kafka.bootstrap.servers` property, Micronaut will provide the value of the `micronaut.testresources.kafka.image-name` property.
+
+A more complex test resource resolver is one which would create a test database.
+In practice, such a resolver is able to resolve _multiple_ properties (which can be queried by Micronaut in _any_ order, in which case any of the properties must return the _same_ test resource), and must know what kind of database to start.
+More interestingly, such a resolver must be able to resolve multiple datasources.
+
+In the experimental implementation, we provide a `JdbcTestResourceResolver` for that purpose.
+The first thing it declares is the list of _required property entries_: this time it's not _none_, since it needs to know about the possible datasource names.
+Therefore, the resolver declares:
+
+- required property entries: `datasources`
+
+Then when Micronaut asks the resolver what properties it can resolve, it will pass in the list of datasource names, so that the resolver can answer:
+
+- resolvable properties: `datasources.default.url`, `datasources.default.username`, `datasources.default.password`
+
+But if the application declares multiple datasources, say for example that there's a `default` and a `users` datasource, then the resolvable properties will become:
+
+- resolvable properties: `datasources.default.url`, `datasources.default.username`, `datasources.default.password`, `datasources.users.url`, `datasources.users.username`, `datasources.users.password`
+
+This technique makes it particularly convenient to spawn different containers for the different datasources, without requiring any user configuration!
+
+Then the resolver needs to declare the properties it needs to be able to determine what database to create.
+For this, it declares:
+
+- required properties: `datasources.default.dialect`, `datasources.default.driverClassName`, `datasources.users.dialect`, `datasources.users.driverClassName`
+
+So when the `resolve` method is called, the resolver can determine which database to use.
 
 #### Build plugins
 
 A key aspect of the implementation is to avoid having to inject test containers in the application classpath (even for tests). Similarly, we'd like to avoid having to modify existing test suites to add support for running test containers.
+
+It is also important so that we can build a native image of the test suite, and run it against test containers like in the JVM mode.
 
 Therefore, the implementation relies on build plugins to drive the lifecycle of test resources.
 
