@@ -71,6 +71,10 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 * Update Github actions should use the correct branch name. [#1259](https://github.com/micronaut-projects/micronaut-starter/pull/1259) 
 * Push the new branch. 
 
+## Website
+
+- [ ] add release to https://github.com/micronaut-projects/micronaut-docs-index/blob/main/releases.yml
+
 ## Post Release checklist
 
 - [ ] Verify https://micronaut.io/docs/ shows the latest release
