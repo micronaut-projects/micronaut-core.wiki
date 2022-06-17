@@ -1,3 +1,5 @@
+This checklist is for adding a new module to our automated native Graal test-suite that is executed nightly on GitLab
+
 ### Module creation
 
 - [ ] Create a new module in https://github.com/micronaut-graal-tests
