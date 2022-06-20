@@ -24,6 +24,7 @@ This checklist is for adding a new module to our automated native Graal test-sui
 - [ ] Add a [`build-xxxx.sh`](https://gitlab.com/micronaut-projects/micronaut-graal-tests/-/blob/3.5.x-stable/build-email.sh) script
 - [ ] And a [`test-xxxx.sh`](https://gitlab.com/micronaut-projects/micronaut-graal-tests/-/blob/3.5.x-stable/test-email.sh) script
 - [ ] Ensure they are both executable
+- [ ] Add the app to [`.gitlab-ci.yml`](https://gitlab.com/micronaut-projects/micronaut-graal-tests/-/blob/3.5.x-stable/.gitlab-ci.yml)
 - [ ] Commit the changes and push
 
 ### Updating utility scripts
