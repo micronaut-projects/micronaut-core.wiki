@@ -54,6 +54,7 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 - [ ] If minor, set the [default branch](https://github.com/micronaut-projects/micronaut-core/settings/branches) to the version released. 
 - [ ] If minor, create a branch for the next minor. 
 - [ ] In the new minor branch, set `projectVersion` in `gradle.properties`. For example, if you create branch 3.5.x set project version to 3.5.0-SNAPSHOT 
+- [ ] If patch, merge up the branch you released into the next minor
 
 
 ### Starter
@@ -70,6 +71,7 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 * Set project version to `3.5.0-SNAPSHOT`. Set Micronaut version to `3.5.0-SNAPSHOT`. 
 * Update Github actions should use the correct branch name. [#1259](https://github.com/micronaut-projects/micronaut-starter/pull/1259) 
 * Push the new branch. 
+- [ ] If patch, merge up the branch you released into the next minor
 
 ## Website
 
