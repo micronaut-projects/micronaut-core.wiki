@@ -1,0 +1,3 @@
+- [ ] [Update managed GraalVM Version in Core](https://github.com/micronaut-projects/micronaut-core/pull/7742)
+- [ ] [Bump up GraalVM base image used in starter](https://github.com/micronaut-projects/micronaut-starter/pull/1339)
+- [ ] [Set GraalVM version in the branch of `gitlab/micronaut-graal-tests` which is going to ship with that version](https://gitlab.com/micronaut-projects/micronaut-graal-tests/-/commit/156653c6b772c2b9f129394c22fc314eb5d41ec4)
