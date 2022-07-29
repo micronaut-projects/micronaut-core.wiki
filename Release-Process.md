@@ -87,6 +87,7 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 ## Post Release Annoucement
 - [ ] Publish blog post
 - [ ] Publish Tweet
+- [ ] [Announce to Gitter](https://github.com/softamo/gitter-rest-api) `java -jar gitter-cli/build/libs/gitter-cli-0.1-all.jar -m="Micronaut Framework X.X.X Released! BLOG_POST_URL" --room=5b03d8ded73408ce4f9a3daa -t`
 
 ## After Core and Starter Release
 
