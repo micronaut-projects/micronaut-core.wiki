@@ -83,6 +83,7 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 - [ ] Verify the new version appears in SDKMan `sdk list micronaut`.
 - [ ] Verify docs are accesible. For example, Docs for 3.4.0 are available at [https://docs.micronaut.io/3.3.4/guide/](https://docs.micronaut.io/3.3.4/guide/)
 - [ ] Verify [latest](https://docs.micronaut.io/latest/guide/) shows the Release version documentation.
+- [ ] Verify the new version is listed at [chocolatey](https://community.chocolatey.org/packages/micronaut). It takes some time. 
 
 ## Post Release Annoucement
 - [ ] Publish blog post
