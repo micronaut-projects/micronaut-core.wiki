@@ -5,7 +5,7 @@
 They should match the projects generated in stater. Use [bash scripts](https://gitlab.com/micronaut-projects/upgrade-micronaut-version/). 
 
 - [ ] `./upgrade-gradle-version.sh`
-- [ ] `./upgrade-gradle-plugin-version.sh`
+- [ ] `./upgrade-gradle-plugin-version.sh` [Micronaut Gradle Plugins](https://plugins.gradle.org/search?term=micronaut)
 - [ ] `./upgrade-micronaut-data-version.sh`
 - [ ] `upgrade-micronaut-version.sh`
 - [ ] `upgrade-shadow-plugin-version.sh`. [Gradle Shadow Plugin](https://plugins.gradle.org/plugin/com.github.johnrengelman.shadow)
