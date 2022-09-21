@@ -135,6 +135,7 @@ The following tasks are necessary if the released version is a new minor.
 ### Branches in GraalVM Tests projects
 
 - [ ] Clone [upgrade-micronaut-version](https://gitlab.com/micronaut-projects/upgrade-micronaut-version) and a create new branch for the next minor in the GraalVM tests projects. For example, if you release, 3.4.0 you will create 3.5.x a branch. `./create-new-branch.sh 3.4.x 3.5.x`
+- [ ] Set the micronaut version of the new branch to the next minor snapshot. If you released 3.4.0, and just created 3.5.x, the next minor branch, you will set 3.5.x branch's micronaut version to be 3.5.0-SNAPSHOT. `./upgrade-micronaut-version.sh 3.5.x 3.4.1 3.5.0`
 
 #### Align `micronaut-graal-tests`branches
 
