@@ -47,6 +47,7 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 
 - [ ] Verify [Github Status is Operational](https://www.githubstatus.com)
 - [ ] Verify [Sonatype is Operational](https://status.maven.org)
+- [ ] Verify [Gradle Status](https://status.gradle.com/)
 - [ ] Trigger the [release of micronaut-core](https://github.com/micronaut-projects/micronaut-core/releases)
    * Set the correct tag. Release Tags start with `v` and follow the semantic version. 
    * Select the branch you want to release. For example, If you want to release 3.4.0, select the 3.4.x branch.
@@ -122,6 +123,9 @@ The following tasks are necessary if the released version is a new minor.
 - [ ] Push the branch to Gitlab.
 - [ ] Disable [old default `stable` pipeline](https://gitlab.com/micronaut-projects/micronaut-graal-tests-scheduler/-/pipeline_schedules?scope=active). For example, if you release 3.4.0, disable pipeline `3.3.x-stable`. Click the edit button (button with a pencil) toggle the active checkmark to disable it.
 - [ ] Create stable Pipeline for next minor. You can reuse the old stable pipeline. Make sure to select the next minor as target branch, update the description and enable active checkmark. 
+
+
+
 
 ##### Dev Pipeline for next minor
 
