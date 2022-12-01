@@ -203,3 +203,9 @@ includeBuild(CORE_PATH) {
     }
 }
 ```
+
+You can then run your tests with
+
+```
+./gradlew check -x generatePomFileForMavenPublication
+```
