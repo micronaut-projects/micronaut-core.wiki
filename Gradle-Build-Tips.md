@@ -179,3 +179,27 @@ implementation(mn.paho.v3) {
 ```
 
 It's important to understand that if a user applies both the BOM _and_ the catalog, overriding the versions in the catalog will have no effect unless there's a direct dependency declared.
+
+## Building a module against a local version of micronaut-core
+
+Sometimes there may be a breakage in a module due to a change in micronaut-core, and it's useful to be able to build against a local version of micronaut-core so you can bisect to find the breakage.
+
+To do this, add the following to your `settings.gradle` (requires at least 6.1.0 of the shared settings plugin)
+
+```
+// Relative path to your local copy of micronaut-core
+def CORE_PATH = "../micronaut-core"
+
+includeBuild(CORE_PATH) {
+    def modules = file("$CORE_PATH/settings.gradle").readLines().findAll {
+       it.startsWith('include "') && !it.startsWith('include ":test')
+    }.collect { it.substring(9) - '"' }
+    
+    
+    dependencySubstitution {
+        modules.each { mod ->
+            substitute module("io.micronaut:micronaut-${mod}") using project(":$mod")
+        }
+    }
+}
+```
