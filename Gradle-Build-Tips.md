@@ -184,7 +184,7 @@ It's important to understand that if a user applies both the BOM _and_ the catal
 
 Sometimes there may be a breakage in a module due to a change in micronaut-core, and it's useful to be able to build against a local version of micronaut-core so you can bisect to find the breakage.
 
-To do this, add the following to your `settings.gradle` (requires at least 6.1.0 of the shared settings plugin)
+To do this, add the following to the `settings.gradle` in your module of interest (requires at least 6.1.0 of the shared settings plugin)
 
 ```
 // Relative path to your local copy of micronaut-core
