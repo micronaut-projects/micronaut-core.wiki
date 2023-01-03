@@ -104,6 +104,10 @@ They should match the projects generated in stater. Use [bash scripts](https://g
 - [ ] Merge PR, updating every guide to the latest version once the Guides Finish building.
 ---
 
+### TechEmpower Benchmarks
+
+- [ ] [Update Micronaut Framework version in TechEmpower Benchmarks repository](https://github.com/TechEmpower/FrameworkBenchmarks/pull/7840/files)
+
 ### GraalVM Test Suite 
 
 - [ ] Branch need to point to next patch snapshot. For example if you release 3.4.0. you should run: `./upgrade-micronaut-version.sh 3.4.x 3.4.0 3.4.1`. Script found in Gitlab: `micronaut-projects/upgrade-micronaut-version`
