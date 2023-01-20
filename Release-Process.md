@@ -6,9 +6,9 @@
     Micronaut Gradle Plugins 
     https://plugins.gradle.org/search?term=micronaut
     - [ ] `./upgrade-micronaut-data-version.sh`
+    https://github.com/micronaut-projects/micronaut-data/releases
     - [ ] `upgrade-micronaut-version.sh`
-    - [ ] `upgrade-shadow-plugin-version.sh`.
-    Gradle Shadow Plugin 
+    - [ ] `upgrade-shadow-plugin-version.sh` Gradle Shadow Plugin
     https://plugins.gradle.org/plugin/com.github.johnrengelman.shadow
 - GraalVM Tests Suite @autodone(true)
     - [ ] Verify stable GraalVM Tests pipeline for the Release passes
