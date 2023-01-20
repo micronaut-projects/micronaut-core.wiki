@@ -121,6 +121,8 @@
 -  TechEmpower Benchmarks @autodone(true)
     - [ ] Update Micronaut Framework version in TechEmpower Benchmarks repository
     https://github.com/TechEmpower/FrameworkBenchmarks/pull/7840/files
+- [ ] Archive Github Release Project
+  https://github.com/orgs/micronaut-projects/projects/
 - GraalVM Test Suite @autodone(true) 
     - [ ] Branch need to point to next patch snapshot
     For example if you release 3.4.0. you should run: `./upgrade-micronaut-version.sh 3.4.x 3.4.0 3.4.1`. Script found in Gitlab: `micronaut-projects/upgrade-micronaut-version`
