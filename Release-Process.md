@@ -98,6 +98,8 @@
         For example, Docs for 3.4.0 are available at https://docs.micronaut.io/3.3.4/guide/
         - [ ] Verify https://docs.micronaut.io/latest/guide/ shows the Release version documentation.
         https://docs.micronaut.io/latest/guide/
+        - [ ] Verify Launch shows the released version and the next snapshot as options. 
+        https://launch.micronaut.io
         - [ ] Verify the new version is listed at chocolatey
         https://community.chocolatey.org/packages/micronaut It takes some time. 
     - Post Release Announcement @autodone(true)
