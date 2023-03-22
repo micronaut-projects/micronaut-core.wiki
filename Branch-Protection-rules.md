@@ -1,5 +1,3 @@
-# Branch Protection Rules
-
 # micronaut-core
 
 Micronaut core branch protection rules are defined directly in the repository settings: 
