@@ -37,6 +37,7 @@
     - [ ] Ensure a micronaut-starter has a branch testing the version to be released. 
     https://github.com/micronaut-projects/micronaut-starter/
     - [ ] Run `./test-lambda.sh`
+    - [ ] Run `./test-lambda-graalvm.sh`
     Prerequisites
     AWS Account
     AWS CLI https://aws.amazon.com/cli/
