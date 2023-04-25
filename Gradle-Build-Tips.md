@@ -204,6 +204,25 @@ includeBuild(CORE_PATH) {
 }
 ```
 
+Or for a kotlin `settings.gradle.kts`:
+
+```
+// Relative path to your local copy of micronaut-core
+val CORE_PATH = "../micronaut-core"
+
+includeBuild(CORE_PATH) {
+    val modules = file("$CORE_PATH/settings.gradle").readLines().filter {
+        it.startsWith("include \"") && !it.startsWith("include \":test")
+    }.map { it.substring(9).replace("\"", "") }
+
+    println(modules)
+    dependencySubstitution {
+        modules.forEach { mod ->
+            substitute(module("io.micronaut:micronaut-${mod}")).using(project(":$mod"))
+        }
+    }
+}
+```
 You can then run your tests with
 
 ```
