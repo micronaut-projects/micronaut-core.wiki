@@ -27,6 +27,7 @@
     - [ ] Review release Milestone and Reschedule unfinished issues
     https://github.com/micronaut-projects/micronaut-core/milestones
     - [ ] Review Project Board. Reschedule unfinished issues to the next project board.
+    https://github.com/orgs/micronaut-projects/projects
     - [ ] Refresh versions (if applicable) in micronaut-parent
     https://github.com/micronaut-projects/micronaut-core/blob/3.4.x/parent/build.gradle
     - [ ] Fill what's new documentation section for the Release
