@@ -104,6 +104,8 @@
         https://launch.micronaut.io
         - [ ] Verify the new version is listed at chocolatey
         https://community.chocolatey.org/packages/micronaut It takes some time. 
+        - [ ] Generate an application in Micronaut Launch, unzip it and check build.gradle is not corrupt
+        https://launch.micronaut.io
     - Post Release Announcement @autodone(true)
         - [ ] Publish blog post
         - [ ] Publish Tweet
