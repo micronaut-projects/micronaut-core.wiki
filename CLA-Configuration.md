@@ -1,8 +1,6 @@
 We use [cla assistant](http://cla-assistant.io) for Contributor License Agreement (CLA).
 
-We require contributors to sign a CLA via GitHub Branch projection checks. 
-
-https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/managing-a-branch-protection-rule
+We require contributors to sign a CLA via [GitHub branch projection rules](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/managing-a-branch-protection-rule).
 
 Sometimes, license/cla may get stuck. Log in to [cla assistant](http://cla-assistant.io) with GitHub user `micronaut-build` and click Recheck PRs. 
 
