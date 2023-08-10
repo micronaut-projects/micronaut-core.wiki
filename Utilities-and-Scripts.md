@@ -6,7 +6,7 @@ They were useful when they were created, but as time moves on they may now not b
 
 With Micronaut 4.0.0 we had a bug in micronaut-build that caused the versions select dropdown to only contain `LATEST` and `SNAPSHOT`.
 
-This was fixed in version 6.5.5 of the build plugins.
+[This was fixed in version 6.5.5 of the build plugins](https://github.com/micronaut-projects/micronaut-build/pull/599).
 
 To patch the documentation (once the project has been updated to use 6.5.5 and the snapshot docs have been published), I wrote a script:
 
