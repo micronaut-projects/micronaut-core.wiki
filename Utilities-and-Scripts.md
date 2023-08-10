@@ -55,6 +55,11 @@ for directory in */ ; do
     echo "[✅ SKIP] $directory with $VERSION_COUNT version options"
   else
     TRIMMED_DIRECTORY="${directory%?}"
+    if [ "$TRIMMED_DIRECTORY" = "latest" ]; then
+      TRIMMED_DIRECTORY="LATEST"
+    elif [ "$TRIMMED_DIRECTORY" = "snapshot" ]; then
+      TRIMMED_DIRECTORY="SNAPSHOT"
+    fi
     SELECTED_FIXED=$(echo "$FIXED" | sed "s#>${TRIMMED_DIRECTORY}</option># selected='selected'>${TRIMMED_DIRECTORY}</option>#")
     echo "[❗ PATCH] $directory with $VERSION_COUNT options"
     sed -i '' "s#.*$PATTERN.*#$SELECTED_FIXED#" "${directory}guide/index.html"
