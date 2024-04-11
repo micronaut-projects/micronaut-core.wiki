@@ -6,6 +6,8 @@
   Ping @graeme or @sdelamo about it. 
 - [ ] Request a [Sonar Cloud](https://sonarcloud.io/organizations/micronaut-projects) admin to add the new project, and disable Automatic Analysis. Ping @sdelamo about it. 
     ![Disable Automatic Analysis in the project administration in Sonar Cloud](https://user-images.githubusercontent.com/864788/163421196-2b692f60-2122-43e3-9509-cd53c6d6f455.png)
+- [ ] Set Long Lived Branches pattern to `\d+\.\d+\.x`
+![SonarCloud Long Lived Branches pattern](https://github.com/micronaut-projects/micronaut-core/assets/864788/a9dc9f29-8ebb-4bad-b8cb-8986d16dd117)
 - [ ] Add module to https://github.com/micronaut-projects/micronaut-docs-index/blob/main/modules.yml
 
 ### Splitting a module out of core to its own repo
