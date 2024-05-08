@@ -6,3 +6,4 @@
 # Checklists
 
 - [GraalVM Release Checklist](https://github.com/micronaut-projects/micronaut-core/wiki/GraalVM-Release-Checklist)
+- [Micronaut Framework Release](https://github.com/micronaut-projects/micronaut-core/wiki/Micronaut-Framework-Release-Checklist)
