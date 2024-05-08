@@ -4,6 +4,7 @@
 - [Core Development Operations](https://github.com/micronaut-projects/micronaut-core/wiki/Core-Development-Team-Operations)
 - [Issue Priority Labels](https://github.com/micronaut-projects/micronaut-core/wiki/Issue-Priority-Labels)
 - [Release Schedule](https://github.com/micronaut-projects/micronaut-core/wiki/Release-Schedule)
+- [Micronaut Websites Structure](https://github.com/micronaut-projects/micronaut-core/wiki/Micronaut-Websites-Structure)
 
 # Checklists
 
