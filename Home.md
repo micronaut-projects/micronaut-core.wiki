@@ -1,1 +1,2 @@
 - [Branch Protection Rules](https://github.com/micronaut-projects/micronaut-core/wiki/Branch-Protection-rules)
+- [Contributor License Agreement (CLA)](https://github.com/micronaut-projects/micronaut-core/wiki/CLA-Configuration)
