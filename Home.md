@@ -10,3 +10,7 @@
 - [GraalVM Release Checklist](https://github.com/micronaut-projects/micronaut-core/wiki/GraalVM-Release-Checklist)
 - [Micronaut Framework Release](https://github.com/micronaut-projects/micronaut-core/wiki/Micronaut-Framework-Release-Checklist)
 - [New Module Checklist](https://github.com/micronaut-projects/micronaut-core/wiki/New-Module-Checklist)
+
+# Scripts
+
+The [scripts](https://github.com/micronaut-projects/scripts) repository contains utilities to automate tasks while working with the framework
