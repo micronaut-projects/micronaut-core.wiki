@@ -7,5 +7,5 @@ Micronaut core branch protection rules are defined directly in the repository se
 
 ## Other Modules
 
-Other modules define them via [terraform in the management repository](https://github.com/micronaut-projects/management/blob/master/repositories.tf#L136-L139)
+Other modules define them via [terraform in the management repository](https://github.com/micronaut-projects/management/blob/master/repositories.tf#L125-L164)
 
