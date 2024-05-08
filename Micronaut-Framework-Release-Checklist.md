@@ -54,7 +54,7 @@
         https://repo1.maven.org/maven2/io/micronaut/micronaut-bom/        
         - [ ] Merge up the branch you released into the next minor
     - Starter @autodone(true)
-        - [ ] Update `micronautVersion` and ``micronautCoreVersion` in `gradle.properties` of starter to the release version and push
+        - [ ] Update `micronautVersion` and `micronautCoreVersion` in `gradle.properties` of starter to the release version and push
         - [ ] Wait for the build to pass
         - [ ] Verify Github Status is Operational
           https://www.githubstatus.com
