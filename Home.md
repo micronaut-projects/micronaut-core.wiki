@@ -1,1 +1,1 @@
-Welcome to the micronaut-core wiki!
+- [Branch Protection Rules](https://github.com/micronaut-projects/micronaut-core/wiki/Branch-Protection-rules)
