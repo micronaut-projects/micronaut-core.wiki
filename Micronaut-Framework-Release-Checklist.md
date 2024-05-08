@@ -70,7 +70,7 @@
         https://github.com/micronaut-projects/micronaut-starter/actions/workflows/release.yml        
         - [ ] Merge up the branch you released into the next minor
     - Micronaut Docs
-      - [ ] Add a relese to Micronaut Docs Index
+      - [ ] Add a release to Micronaut Docs Index
        Example PR: https://github.com/micronaut-projects/micronaut-docs-index/pull/115
     - Post Release checklist @autodone(true)       
         - [ ] Verify https://micronaut.io/docs/ shows the latest release.
@@ -87,9 +87,12 @@
         https://community.chocolatey.org/packages/micronaut It takes some time. 
     - Post Release Announcement @autodone(true)
         - [ ] Publish blog post
+        - [ ] Generate an image for the release using the Pixelmator file and Shortcuts.
+        - [ ] Compose Social Media Message
+        `The Micronaut Foundation is excited to announce the release of Micronaut framework RELEASE_NUMBER Please see our latest blog post for more details. URL_TO_THE_BLOG_POST #micronaut`
         - [ ] Publish Tweet
         - [ ] Publish to Mastodon
-        - [ ] Announce to Discord Release Channel     
+        - [ ] Announce in the Discord `announcements` room
         - [ ] Announce to LinkedIn
         - [ ] Announce it in the Micronaut Youtube Community Tab
         https://www.youtube.com/@MicronautFramework/community   
