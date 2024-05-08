@@ -1,6 +1,8 @@
 - Guides @autodone(true)
     - [ ] Verify Github Action Test SNAPSHOT passed @autodone(true)
-    https://github.com/micronaut-projects/micronaut-guides/actions/workflows/snapshot.yml    
+    https://github.com/micronaut-projects/micronaut-guides/actions/workflows/snapshot.yml
+- Modules Alignment
+    -  [ ] To support [Kotlin and Maven](https://github.com/micronaut-projects/micronaut-platform/discussions/1074), every module that ships an annotation processor should be released with the same version of the core in the framework release.
 - GitHub Project @autodone(true)
     - [ ] Create a new patch Project Board.
     - [ ] Ensure the new GitHub Project is public. 
