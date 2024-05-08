@@ -2,6 +2,7 @@
 - [Micronaut Branch Naming](https://github.com/micronaut-projects/micronaut-core/wiki/Micronaut-Branch-Naming)
 - [Micronaut Module Versioning](https://github.com/micronaut-projects/micronaut-core/wiki/Micronaut-Module-Versioning)
 - [Micronaut Module Upgrade Strategy](https://github.com/micronaut-projects/micronaut-core/wiki/Module-Upgrade-Strategy)
+- [BOM Files and Gradle Build Tips](https://github.com/micronaut-projects/micronaut-core/wiki/Gradle-Build-Tips)
 - [Contributor License Agreement (CLA)](https://github.com/micronaut-projects/micronaut-core/wiki/CLA-Configuration)
 - [Core Development Operations](https://github.com/micronaut-projects/micronaut-core/wiki/Core-Development-Team-Operations)
 - [Issue Priority Labels](https://github.com/micronaut-projects/micronaut-core/wiki/Issue-Priority-Labels)
