@@ -1,3 +1,5 @@
+- [Micronaut Roadmap](https://micronaut.io/micronaut-roadmap/)
+- [Micronaut Planning](https://github.com/micronaut-projects/micronaut-core/discussions/categories/planning)
 - [Branch Protection Rules](https://github.com/micronaut-projects/micronaut-core/wiki/Branch-Protection-rules)
 - [Micronaut Branch Naming](https://github.com/micronaut-projects/micronaut-core/wiki/Micronaut-Branch-Naming)
 - [Micronaut Module Versioning](https://github.com/micronaut-projects/micronaut-core/wiki/Micronaut-Module-Versioning)
