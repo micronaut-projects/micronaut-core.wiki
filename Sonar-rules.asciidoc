@@ -1,0 +1,8 @@
+This page contains some custom Sonar rules that will help users to identify Micronaut antipatterns and problems, and how to mitigate them.
+
+[%autowidth]
+|===
+| Title | Why is this an issue | Impact | How to fix it explanation | Non Compliant example | Compliant code example | Links
+|===
+
+
