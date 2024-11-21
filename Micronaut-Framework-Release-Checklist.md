@@ -96,6 +96,8 @@
         - [ ] Publish to Mastodon
         - [ ] Announce in the Discord `announcements` room
         - [ ] Announce to LinkedIn
+        - [ ] Announce it to Bsky
+        https://bsky.app/profile/micronautfw.bsky.social
         - [ ] Announce it in the Micronaut Youtube Community Tab
         https://www.youtube.com/@MicronautFramework/community   
 - Guides @autodone(true)
