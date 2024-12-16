@@ -96,6 +96,7 @@
         - [ ] Publish to Mastodon
         - [ ] Announce in the Discord `announcements` room
         - [ ] Announce to LinkedIn
+        https://www.linkedin.com/showcase/28176137/admin/page-posts/published/
         - [ ] Announce it to Bsky
         https://bsky.app/profile/micronautfw.bsky.social
         - [ ] Announce it in the Micronaut Youtube Community Tab
