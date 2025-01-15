@@ -36,6 +36,10 @@ Found vulnerabilities in 1 dependencies
    CVSS Score:  (7.7/10, High)
 ```
 
+When a vulnerability is found, the report contains a link to the security information for a certain package. For example, for the package `org.bouncycastle:bcprov-jdk15on`:
+
+https://ossindex.sonatype.org/component/pkg:maven/org.bouncycastle/bcprov-jdk15on
+
 The plugin is configured in the `*-module.gradle` file placed in `buildSrc`. For example in the MQTT module is `buildSrc/src/main/groovy/io.micronaut.build.internal.mqtt-module.gradle`
 
 You can exclude certain coordinates: 
