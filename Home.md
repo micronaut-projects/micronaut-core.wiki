@@ -10,7 +10,7 @@
 - [Issue Priority Labels](https://github.com/micronaut-projects/micronaut-core/wiki/Issue-Priority-Labels)
 - [Release Schedule](https://github.com/micronaut-projects/micronaut-core/wiki/Release-Schedule)
 - [Micronaut Websites Structure](https://github.com/micronaut-projects/micronaut-core/wiki/Micronaut-Websites-Structure)
-- [Vulnerabilities scanning with Sonatype Scan Gralde Plugin](https://github.com/micronaut-projects/micronaut-core/wiki/Vulnerabilities-scanning-with-Sonatype-Scan-Gradle-Plugin)
+- [Vulnerabilities scanning with Sonatype Scan Gradle Plugin](https://github.com/micronaut-projects/micronaut-core/wiki/Vulnerabilities-scanning-with-Sonatype-Scan-Gradle-Plugin)
 
 # Checklists
 
