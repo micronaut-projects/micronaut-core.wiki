@@ -11,7 +11,7 @@ ossIndexUsername=emailiusedtoregisterinossindex@email.com
 ossIndexPassword=supersecretpassword
 ```
 
-You can run the Gradle task `./gradlew ossIndexAudit --info`
+You can run the Gradle task `./gradlew ossIndexAudit --no-parallel --info`
 
 
 If there is any vulnerability, you will see something like: 
