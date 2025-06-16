@@ -16,9 +16,11 @@
 
 - [Minor Branch Checklist](https://github.com/micronaut-projects/micronaut-core/wiki/Minor-Branch-Checklist)
 - [Module Release](https://github.com/micronaut-projects/micronaut-core/wiki/Module-Release)
+- [Module Release Troubleshooting](https://github.com/micronaut-projects/micronaut-core/wiki/Module-Release-Troubleshooting)
 - [Micronaut Framework Release](https://github.com/micronaut-projects/micronaut-core/wiki/Micronaut-Framework-Release-Checklist)
 - [GraalVM Release Checklist](https://github.com/micronaut-projects/micronaut-core/wiki/GraalVM-Release-Checklist)
 - [New Module Checklist](https://github.com/micronaut-projects/micronaut-core/wiki/New-Module-Checklist)
+
 
 # Scripts
 
