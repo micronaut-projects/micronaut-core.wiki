@@ -1,9 +1,9 @@
-- Guides @autodone(true)
-    - [ x Verify Github Action Test SNAPSHOT passed @autodone(true)
+- Guides
+    - [ x Verify Github Action Test SNAPSHOT passed 
     https://github.com/micronaut-projects/micronaut-guides/actions/workflows/snapshot.yml
 - Modules Alignment
     -  [x] To support [Kotlin and Maven](https://github.com/micronaut-projects/micronaut-platform/discussions/1074), every module that ships an annotation processor should be released with the same version of the core in the framework release.
-- GitHub Project @autodone(true)
+- GitHub Project
     - [x] Create a new patch Project Board.
     - [x] Ensure the new GitHub Project is public. 
     - [x] Review Project Board. Reschedule unfinished issues to the next project board.
@@ -20,7 +20,7 @@
       ```
       And the scripts tells you if there are any necessary module upgrades.
     - [x] Wait until the build passes and it publishes the snapshot
-- Starter @autodone(true)
+- Starter
     - Merge-up any prior branch
     - [x] Ensure `micronaut-starter` branch is publishing snapshots correct. Github actions should use the correct branch name.
     https://github.com/micronaut-projects/micronaut-starter/pull/1259
@@ -37,25 +37,25 @@
     https://github.com/micronaut-projects/micronaut-starter
     - [x] Trigger a build of micronaut-starter using the core version in platform ensure the latest changes are compatible
     - [x] Wait for the starter build to pass.
-- Marketing @autodone(true)
+- Marketing
     - [ ] Create a blog post. Share the blog post with the core development team via discussions
     https://github.com/orgs/micronaut-projects/teams/core-developers
-- Release @autodone(true) 
-    - Platform @autodone(true)
+- Releases 
+    - Release Platform 
         - [ ] Verify Github Status is Operational
         https://www.githubstatus.com
         - [ ] Verify Sonatype is Operational
         https://status.maven.org
         - [ ] Verify Gradle Status
         https://status.gradle.com/
-        - [ ] Trigger the release of micronaut-platform @autodone(true)
-        https://github.com/micronaut-projects/micronaut-core/releases
+        - [ ] Trigger the release of micronaut-platform 
+        https://github.com/micronaut-projects/micronaut-platform/releases
             - Set the correct tag. Release Tags start with `v` and follow the semantic version. 
             - Select the branch you want to release. For example, If you want to release 3.4.0, select the 3.4.x branch.
         - [ ] Wait for the release to be available in maven central
-        https://repo1.maven.org/maven2/io/micronaut/micronaut-bom/        
+        https://repo1.maven.org/maven2/io/micronaut/platform/micronaut-platform/4.9.0/micronaut-platform-4.9.0.pom
         - [ ] Merge up the branch you released into the next minor
-    - Starter @autodone(true)
+    - Starter
         - [ ] Update `micronautVersion` and `micronautCoreVersion` in `gradle.properties` of starter to the release version and push
         - [ ] Wait for the build to pass
         - [ ] Verify Github Status is Operational
@@ -73,7 +73,7 @@
         - [ ] Merge up the branch you released into the next minor
     - Micronaut Docs
       - [ ] Merge [Micronaut Docs Index PR](https://github.com/micronaut-projects/micronaut-docs-index/pull/158)
-    - Post Release checklist @autodone(true)       
+    - Post Release checklist      
         - [ ] Verify https://micronaut.io/docs/ shows the latest release.
         - [ ] Verify the new version appears in SDKMan `sdk list micronaut`.
         - [ ] Clear website cache
@@ -86,7 +86,7 @@
         https://launch.micronaut.io
         - [ ] Verify the new version is listed at chocolatey
         https://community.chocolatey.org/packages/micronaut It takes some time. 
-    - Post Release Announcement @autodone(true)
+    - Post Release Announcement
         - [ ] Publish blog post
         - [ ] Generate an image for the release using the Pixelmator file and Shortcuts.
         - [ ] Compose Social Media Message
@@ -100,12 +100,12 @@
         https://bsky.app/profile/micronautfw.bsky.social
         - [ ] Announce it in the Micronaut Youtube Community Tab
         https://www.youtube.com/@MicronautFramework/community   
-- Guides @autodone(true)
+- Guides
     - [ ] Create a new PR in micronaut-guides to use released version by updating version.txt. 
     https://github.com/micronaut-projects/micronaut-guides
     https://github.com/micronaut-projects/micronaut-guides/blob/master/version.txt
     - [ ] Merge PR, updating every guide to the latest version once the Guides Finish building.
--  TechEmpower Benchmarks @autodone(true)
+-  TechEmpower Benchmarks
     - [ ] Update Micronaut Framework version in TechEmpower Benchmarks repository
     https://github.com/TechEmpower/FrameworkBenchmarks/pull/8778#pullrequestreview-2039293739
 - [ ] Archive Github Release Project
