@@ -38,8 +38,8 @@
     - [x] Trigger a build of micronaut-starter using the core version in platform ensure the latest changes are compatible
     - [x] Wait for the starter build to pass.
 - Marketing
-    - [ ] Create a blog post. Share the blog post with the core development team via discussions
-    https://github.com/orgs/micronaut-projects/teams/core-developers
+    - [x] Create a blog post. Share the blog post with the core development team via discussions
+    There is platform 4.9.0 draft release with the blog post contents https://github.com/micronaut-projects/micronaut-platform/releases/edit/untagged-ff333a804e41edd4b02f
 - Releases 
     - Release Platform 
         - [ ] Verify Github Status is Operational
