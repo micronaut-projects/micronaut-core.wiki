@@ -27,7 +27,7 @@
     - [x] Ensure a micronaut-starter has a branch testing the version to be released. 
     https://github.com/micronaut-projects/micronaut-starter/
     - [x] Run `./test-lambda.sh`
-    - [ ] Run `./test-lambda-graalvm.sh`
+    - [x] Run `./test-lambda-graalvm.sh`
     - [ ] Run `./test-lambda-maven.sh`    
     Prerequisites
     AWS Account
