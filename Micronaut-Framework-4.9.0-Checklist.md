@@ -87,6 +87,7 @@
         - [ ] Verify the new version is listed at chocolatey
         https://community.chocolatey.org/packages/micronaut It takes some time. 
     - Post Release Announcement
+        - [ ] Publish Jonas Blog post
         - [ ] Publish blog post
         - [ ] Generate an image for the release using the Pixelmator file and Shortcuts.
         - [ ] Compose Social Media Message
