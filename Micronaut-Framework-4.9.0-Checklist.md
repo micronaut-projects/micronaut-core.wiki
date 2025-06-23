@@ -72,8 +72,7 @@
         https://github.com/micronaut-projects/micronaut-starter/actions/workflows/release.yml        
         - [ ] Merge up the branch you released into the next minor
     - Micronaut Docs
-      - [ ] Add a release to Micronaut Docs Index
-       Example PR: https://github.com/micronaut-projects/micronaut-docs-index/pull/115
+      - [ ] Merge [Micronaut Docs Index PR](https://github.com/micronaut-projects/micronaut-docs-index/pull/158)
     - Post Release checklist @autodone(true)       
         - [ ] Verify https://micronaut.io/docs/ shows the latest release.
         - [ ] Verify the new version appears in SDKMan `sdk list micronaut`.
