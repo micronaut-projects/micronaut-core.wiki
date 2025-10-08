@@ -48,6 +48,7 @@
         https://status.maven.org
         - [ ] Verify Gradle Status
         https://status.gradle.com/
+        - [ ] [Generate Micronaut Platform Release notes](https://github.com/micronaut-projects/micronaut-core/wiki/Prompt-to-generate-Micronaut-Platform-Release-Notes)
         - [ ] Trigger the release of micronaut-platform @autodone(true)
         https://github.com/micronaut-projects/micronaut-core/releases
             - Set the correct tag. Release Tags start with `v` and follow the semantic version. 
