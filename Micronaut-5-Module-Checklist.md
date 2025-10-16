@@ -4,4 +4,4 @@
 - [ ] [Use JUnit from Micronaut Test](https://github.com/micronaut-projects/micronaut-problem-json/commit/ab5ab058376146de21db5b7105b08eb15c696c69)
 - [ ] Add [Junit Platform](https://github.com/micronaut-projects/micronaut-problem-json/commit/c794deeb4a1ccf162d56f1795da98a6368734a85)
 - [ ] [Update baseline to 21](https://github.com/micronaut-projects/micronaut-problem-json/commit/f5e301fefdfb15d81cc73c2b3bd3a2b59a82d587)
-- [ ] [Update GitHub Actions Java baselines](https://github.com/micronaut-projects/micronaut-problem-json/commit/d60e56e3075b1782d3061dd9f73aab2e05c385e0)
+- [ ] [Update GitHub Actions Java baselines](https://github.com/micronaut-projects/micronaut-problem-json/commit/d60e56e3075b1782d3061dd9f73aab2e05c385e0) and force [GraalVM GitHub Action to use 21](https://github.com/micronaut-projects/micronaut-problem-json/commit/be1e93abd59173dfad6d266b8a31adf72e272ced)
