@@ -36,3 +36,5 @@ kotlin {
 [eg](https://github.com/micronaut-projects/micronaut-picocli/pull/481/commits/84334f5aba6573e5951932cc148c4826508d39df)
 for Java baseline : plugin-> id "io.micronaut.build.internal.java-base"
 for kotlin baseline : plugin -> id "io.micronaut.build.internal.kotlin-base" 
+
+- [ ] if Junit 5 : [chnage test imports](https://github.com/micronaut-projects/micronaut-picocli/pull/481/commits/51f341f783a04c6173b29dd7917a1bf810260e92)
