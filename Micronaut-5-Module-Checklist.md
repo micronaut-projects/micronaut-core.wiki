@@ -31,17 +31,6 @@ kotlin {
 }
 ```
 
-Use instead: 
-
-```kotlin
-java {
-    sourceCompatibility = JavaVersion.VERSION_21
-    targetCompatibility = JavaVersion.VERSION_21
-}
-
-kotlin {
-   compilerOptions {
-        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21
-   }
-}
-```
+Use instead: [eg](https://github.com/micronaut-projects/micronaut-picocli/pull/481/commits/84334f5aba6573e5951932cc148c4826508d39df)
+for Java baseline : plugin-> id "io.micronaut.build.internal.java-base"
+for kotlin baseline : plugin -> id "io.micronaut.build.internal.kotlin-base" 
