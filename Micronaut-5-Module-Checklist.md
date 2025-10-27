@@ -18,14 +18,8 @@ java {
 }
 ```
 
-Use instead: 
+Remove it (we must not use toolchains).
 
-```kotlin
-java {
-    sourceCompatibility = JavaVersion.VERSION_21
-    targetCompatibility = JavaVersion.VERSION_21
-}
-```
 - [ ] Kotlin `compilerOptions` instead of `jmvToolChain`. If the module defines: 
 
 ```kotlin
@@ -39,6 +33,11 @@ kotlin {
 Use instead: 
 
 ```kotlin
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
 kotlin {
    compilerOptions {
         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21
