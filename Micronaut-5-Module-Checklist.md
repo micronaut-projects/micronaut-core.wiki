@@ -31,7 +31,7 @@ kotlin {
 }
 ```
 
-- Use instead: 
+- Use instead:. 
 [eg](https://github.com/micronaut-projects/micronaut-picocli/pull/481/commits/84334f5aba6573e5951932cc148c4826508d39df)
 for Java baseline : plugin-> id "io.micronaut.build.internal.java-base"
 for kotlin baseline : plugin -> id "io.micronaut.build.internal.kotlin-base" 
