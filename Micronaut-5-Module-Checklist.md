@@ -34,7 +34,7 @@ Remove it (we must not use toolchains).
 for Java baseline : plugin-> id "io.micronaut.build.internal.java-base"
 for kotlin baseline : plugin -> id "io.micronaut.build.internal.kotlin-base" 
 
-- [ ] if Junit 5 : [chnage test imports](https://github.com/micronaut-projects/micronaut-picocli/pull/481/commits/51f341f783a04c6173b29dd7917a1bf810260e92)
+- [ ] if the build fails test compilation, most likely tests were accidentally using JUnit 4 annotations or assertions. Use JUnit 5 : [change test imports](https://github.com/micronaut-projects/micronaut-picocli/pull/481/commits/51f341f783a04c6173b29dd7917a1bf810260e92)
 
 - In order to use the default Groovy, Micronaut Docs, Micronaut Test, Micronaut Logging, Spock, JUnit versions remove from `gradle/libs.versions.toml`:
 
