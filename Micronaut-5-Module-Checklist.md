@@ -29,3 +29,15 @@ for Java baseline : plugin-> id "io.micronaut.build.internal.java-base"
 for kotlin baseline : plugin -> id "io.micronaut.build.internal.kotlin-base" 
 
 - [ ] if Junit 5 : [chnage test imports](https://github.com/micronaut-projects/micronaut-picocli/pull/481/commits/51f341f783a04c6173b29dd7917a1bf810260e92)
+
+- In order to use the default Groovy, Micronaut Docs, Micronaut Test, Micronaut Logging, Spock, JUnit versions remove from `gradle/libs.versions.toml`:
+
+```diff
+-micronaut-docs = "3.0.0"
+-micronaut-test = "4.9.0"
+-groovy = "4.0.13"
+-spock = "2.3-groovy-4.0"
+-junit5 = "5.14.0"
+ kotlin = "2.2.21"
+-micronaut-logging = "1.7.1"
+```
