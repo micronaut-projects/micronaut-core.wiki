@@ -21,15 +21,6 @@ java {
 
 Remove it (we must not use toolchains).
 
-- [ ] Kotlin `compilerOptions` instead of `jmvToolChain`. If the module defines: 
-
-```kotlin
-kotlin {
-     jvmToolchain {
-        languageVersion.set(JavaLanguageVersion.of(21))
-    }
-}
-```
 
 - Use instead:
 
