@@ -46,6 +46,5 @@ for kotlin baseline : plugin -> id "io.micronaut.build.internal.kotlin-base"
 -junit5 = "5.14.0"
  kotlin = "2.2.21"
 -micronaut-logging = "1.7.1"
-
-- Java 25 introduces [java.lang.IO](http://java.lang.io/), so if a Groovy test uses `@ExecuteOn(IO)` it will fail compilation even with a static import.
 ```
+- Java 25 introduces [java.lang.IO](http://java.lang.io/), so if a Groovy test uses `@ExecuteOn(IO)` it will fail compilation even with a static import.
