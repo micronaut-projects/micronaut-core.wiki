@@ -48,3 +48,35 @@ for kotlin baseline : plugin -> id "io.micronaut.build.internal.kotlin-base"
 -micronaut-logging = "1.7.1"
 ```
 - Java 25 introduces [java.lang.IO](http://java.lang.io/), so if a Groovy test uses `@ExecuteOn(IO)` it will fail compilation even with a static import.
+
+## JSpecify
+
+Micronaut 5 modules should replace Micronaut Nullability annotations with JSpecify Nullability annotations. 
+We need to replace usages of `io.micronaut.core.annotation.Nullable` with `org.jspecify.annotations.Nullable` and usages of `io.micronaut.core.annotation.NonNull` with `org.jspecify.annotations.NonNull`
+
+### Full Qualified Types
+
+When specifying the full qualified type, with Micronaut nullability annotations you could have:
+
+```java
+public ReadBuffer adapt(@NonNull io.micronaut.core.io.buffer.ByteBuffer<?> buffer) {
+```
+
+With JSpecify you need to have:
+
+```java
+public ReadBuffer adapt(io.micronaut.core.io.buffer.@NonNull ByteBuffer<?> buffer) {
+Inner classes
+```
+
+For inner classes, Micronaut annotations you could do:
+
+```java
+public FileChangedEvent(@NonNull Path path, @NonNull WatchEvent.Kind eventType) {
+```
+
+With JSpecify, you will need to do:
+
+```java
+public FileChangedEvent(@NonNull Path path, WatchEvent.@NonNull Kind eventType) {
+```
