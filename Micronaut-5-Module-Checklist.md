@@ -80,3 +80,7 @@ With JSpecify, you will need to do:
 ```java
 public FileChangedEvent(@NonNull Path path, WatchEvent.@NonNull Kind eventType) {
 ```
+
+### Update to Jackson 3
+
+`micronaut-jackson-databind` using Jackson 3. Check [Jackson3 upgrade guide](https://github.com/FasterXML/jackson/blob/main/jackson3/MIGRATING_TO_JACKSON_3.md) or [Jackson 3 release notes](https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0)
