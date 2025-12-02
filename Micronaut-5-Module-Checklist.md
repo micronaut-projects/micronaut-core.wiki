@@ -83,7 +83,25 @@ public FileChangedEvent(@NonNull Path path, WatchEvent.@NonNull Kind eventType) 
 
 ### Update to Jackson 3
 
-`micronaut-jackson-databind` using Jackson 3. Check [Jackson3 upgrade guide](https://github.com/FasterXML/jackson/blob/main/jackson3/MIGRATING_TO_JACKSON_3.md) or [Jackson 3 release notes](https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0)
+`micronaut-jackson-databind` using Jackson 3. Check [Jackson3 upgrade guide](https://github.com/FasterXML/jackson/blob/main/jackson3/MIGRATING_TO_JACKSON_3.md) or [Jackson 3 release notes](https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0). 
+
+You can also use the Upgrade from [Jackson 2 to Jackson 3 open rewrite recipe](https://docs.openrewrite.org/recipes/java/jackson/upgradejackson_2_3). 
+
+```kotlin
+plugins {
+...
+    id("org.openrewrite.rewrite")
+}
+repositories {
+    mavenCentral()
+}
+rewrite {
+    activeRecipe("org.openrewrite.java.jackson.UpgradeJackson_2_3")
+}
+dependencies {
+    rewrite("org.openrewrite.recipe:rewrite-jackson:1.11.0")
+    compileOnly("tools.jackson.core:jackson-databind:2.17.2")
+```
 
 Replace `com.fasterxml.jackson.databind.annotation.JsonDeserialize` with `tools.jackson.databind.annotation.JsonDeserialize`.
 Replace `tools.jackson.databind.annotation.JsonPOJOBuilder` with `tools.jackson.databind.annotation.JsonPOJOBuilder`.
