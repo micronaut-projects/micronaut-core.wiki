@@ -103,24 +103,28 @@ dependencies {
     compileOnly("tools.jackson.core:jackson-databind:2.17.2")
 ```
 
-Replace `com.fasterxml.jackson.databind.annotation.JsonDeserialize` with `tools.jackson.databind.annotation.JsonDeserialize`.
-Replace `tools.jackson.databind.annotation.JsonPOJOBuilder` with `tools.jackson.databind.annotation.JsonPOJOBuilder`.
-Replace `com.fasterxml.jackson.databind.JsonNode` with `tools.jackson.databind.JsonNode`
-Replace `com.fasterxml.jackson.databind.node.JsonNodeFactory` with `tools.jackson.databind.node.JsonNodeFactory`
-Replace `com.fasterxml.jackson.databind.node.ObjectNode` with `tools.jackson.databind.node.ObjectNode`
-Replace `com.fasterxml.jackson.databind.ObjectMapper` with `tools.jackson.databind.ObjectMapper`
-Replace `com.fasterxml.jackson.databind.PropertyNamingStrategies` with `tools.jackson.databind.PropertyNamingStrategies`
-Replace `com.fasterxml.jackson.core.JsonParser` with `tools.jackson.core.JsonParser`.
-Replace `com.fasterxml.jackson.core.JsonToken` with `tools.jackson.core.JsonToken`.
-Replace `com.fasterxml.jackson.core.JsonFactory` with `tools.jackson.core.json.JsonFactory`
-Replace `com.fasterxml.jackson.core.StreamWriteFeature` with `tools.jackson.core.StreamWriteFeature`.
-Replace `com.fasterxml.jackson.core.json.JsonReadFeature` with `tools.jackson.core.json.JsonReadFeature`.
-Replace `com.fasterxml.jackson.core.json.JsonWriteFeature` with `tools.jackson.core.json.JsonWriteFeature`. 
-Replace `com.fasterxml.jackson.core.JsonFactoryBuilder` with `tools.jackson.core.json.JsonFactoryBuilder`.
-Replace `com.fasterxml.jackson.databind.ser.impl.SimpleFilterProvider`. with `tools.jackson.databind.ser.std.SimpleFilterProvider`
+- Replace `com.fasterxml.jackson.databind.annotation.JsonDeserialize` with `tools.jackson.databind.annotation.JsonDeserialize`.
+- Replace `tools.jackson.databind.annotation.JsonPOJOBuilder` with `tools.jackson.databind.annotation.JsonPOJOBuilder`.
+- Replace `com.fasterxml.jackson.databind.JsonNode` with `tools.jackson.databind.JsonNode`
+- Replace `com.fasterxml.jackson.databind.node.JsonNodeFactory` with `tools.jackson.databind.node.JsonNodeFactory`
+- Replace `com.fasterxml.jackson.databind.node.ObjectNode` with `tools.jackson.databind.node.ObjectNode`
+- Replace `com.fasterxml.jackson.databind.ObjectMapper` with `tools.jackson.databind.ObjectMapper`
+- Replace `com.fasterxml.jackson.databind.PropertyNamingStrategies` with `tools.jackson.databind.PropertyNamingStrategies`
+- Replace `com.fasterxml.jackson.core.JsonParser` with `tools.jackson.core.JsonParser`.
+- Replace `com.fasterxml.jackson.core.JsonToken` with `tools.jackson.core.JsonToken`.
+- Replace `com.fasterxml.jackson.core.JsonFactory` with `tools.jackson.core.json.JsonFactory`
+- Replace `com.fasterxml.jackson.core.StreamWriteFeature` with `tools.jackson.core.StreamWriteFeature`.
+- Replace `com.fasterxml.jackson.core.json.JsonReadFeature` with `tools.jackson.core.json.JsonReadFeature`.
+- Replace `com.fasterxml.jackson.core.json.JsonWriteFeature` with `tools.jackson.core.json.JsonWriteFeature`. 
+- Replace `com.fasterxml.jackson.core.JsonFactoryBuilder` with `tools.jackson.core.json.JsonFactoryBuilder`.
+- Replace `com.fasterxml.jackson.databind.ser.impl.SimpleFilterProvider`. with `tools.jackson.databind.ser.std.SimpleFilterProvider`
 
-Replace `com.fasterxml.jackson.core.JsonGenerator` with `tools.jackson.core.JsonGenerator`. 
-Replace `com.fasterxml.jackson.databind.jsonFormatVisitors.JsonObjectFormatVisitor` with `tools.jackson.databind.jsonFormatVisitors.JsonObjectFormatVisitor`.
-Replace `com.fasterxml.jackson.databind.ser.BeanPropertyWriter` with `tools.jackson.databind.ser.BeanPropertyWriter`.
-Replace `com.fasterxml.jackson.databind.ser.PropertyFilter` with `tools.jackson.databind.ser.PropertyFilter`.
-Replace `com.fasterxml.jackson.databind.ser.PropertyWriter` with `tools.jackson.databind.ser.PropertyWriter`.
+- Replace `com.fasterxml.jackson.core.JsonGenerator` with `tools.jackson.core.JsonGenerator`. 
+- Replace `com.fasterxml.jackson.databind.jsonFormatVisitors.JsonObjectFormatVisitor` with `tools.jackson.databind.jsonFormatVisitors.JsonObjectFormatVisitor`.
+- Replace `com.fasterxml.jackson.databind.ser.BeanPropertyWriter` with `tools.jackson.databind.ser.BeanPropertyWriter`.
+- Replace `com.fasterxml.jackson.databind.ser.PropertyFilter` with `tools.jackson.databind.ser.PropertyFilter`.
+- Replace `com.fasterxml.jackson.databind.ser.PropertyWriter` with `tools.jackson.databind.ser.PropertyWriter`.
+
+**exceptions**
+- Somes instances of `com.fasterxml.jackson.core.JsonParseException` are now `tools.jackson.core.JacksonException`.
+- `com.fasterxml.jackson.databind.JsonMappingException` (root for databind exceptions) becomes `tools.jackson.databind.DatabindException`
