@@ -4,6 +4,23 @@ This [pull request](https://github.com/micronaut-projects/micronaut-picocli/pull
 
 ## Checklist
 
+- [ ] Root `build.gradle` should add: 
+
+```kotlin
+plugins {
+    id "io.micronaut.build.internal.parent"
+}
+```
+
+not: 
+
+```kotlin
+plugins {
+    id 'io.micronaut.build.internal.docs'
+    id 'io.micronaut.build.internal.quality-reporting'
+}
+```
+
 - [ ] Update to [Gradle 9.1](https://github.com/micronaut-projects/micronaut-problem-json/commit/62ca73e577dba6eb6fa94f50596d80709713dfcb)
 - [ ] Update to the latest release of [Micronaut Gradle Build Plugin](https://github.com/micronaut-projects/micronaut-build/releases). 
 - [ ] Update Micronaut Build to 8.0.0-M6 
