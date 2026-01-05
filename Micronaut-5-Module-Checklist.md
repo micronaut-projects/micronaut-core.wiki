@@ -98,6 +98,26 @@ With JSpecify, you will need to do:
 public FileChangedEvent(@NonNull Path path, WatchEvent.@NonNull Kind eventType) {
 ```
 
+
+### Using JUNIT with Micronaut Build
+
+Instead of doing 
+
+```kotlin
+micronautBuild {
+    testFramework = io.micronaut.build.TestFramework.JUNIT5
+}
+```
+
+do
+
+```kotlin
+micronautBuild {
+    testFramework = io.micronaut.build.TestFramework.JUNIT6
+}
+```
+
+
 ### Update to Jackson 3
 
 `micronaut-jackson-databind` using Jackson 3. Check [Jackson3 upgrade guide](https://github.com/FasterXML/jackson/blob/main/jackson3/MIGRATING_TO_JACKSON_3.md) or [Jackson 3 release notes](https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0). 
