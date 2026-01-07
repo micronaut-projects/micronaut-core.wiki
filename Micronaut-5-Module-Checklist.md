@@ -32,6 +32,8 @@ plugins {
 - [ ] [Update KSP Gradle Version to latest stable version](https://central.sonatype.com/artifact/com.google.devtools.ksp/com.google.devtools.ksp.gradle.plugin)
 - [ ] If the module uses the shadow plugin, update it to the new shadow plugin. Instead of `gradle.plugin.com.github.johnrengelman:shadow`, it should be `com.gradleup.shadow:shadow-gradle-plugin`.
 - [ ] [Failed to load JUnit Platform](https://github.com/micronaut-projects/micronaut-mqtt/pull/552/commits/ef67476afe819f4f472363ba0d84bbac80cf3d4f)
+
+
 - [ ] If the module defines: 
 
 ```kotlin
@@ -42,8 +44,36 @@ java {
 }
 ```
 
-Remove it (we must not use toolchains).
+Use instead: 
 
+```kotlin
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+```
+- [ ] Kotlin `compilerOptions` instead of `jmvToolChain`. If the module defines: 
+
+```kotlin
+kotlin {
+     jvmToolchain {
+        languageVersion.set(JavaLanguageVersion.of(21))
+    }
+}
+```
+
+Use instead: 
+
+```kotlin
+kotlin {
+   compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21
+   }
+}
+```
+
+
+An even better alternative is to remove it (we must not use toolchains).
 
 - Use instead:
 
