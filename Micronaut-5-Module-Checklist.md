@@ -194,3 +194,5 @@ dependencies {
 **exceptions**
 - Somes instances of `com.fasterxml.jackson.core.JsonParseException` are now `tools.jackson.core.JacksonException`.
 - `com.fasterxml.jackson.databind.JsonMappingException` (root for databind exceptions) becomes `tools.jackson.databind.DatabindException`
+- `com.fasterxml.jackson.core.JsonProcessingException` becomes `tools.jackson.core.JacksonException`
+- `com.fasterxml.jackson.databind.exc.InvalidFormatException` becomes `tools.jackson.databind.exc.InvalidFormatException`
