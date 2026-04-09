@@ -1,0 +1,70 @@
+## GRADLE APPLICATIONS
+
+### VERSION UPDATE
+
+Set `micronautVersion ` property in `gradle.properties`.
+
+`micronautVersion=5.0.0-M1`
+
+### UPDATE GRADLE TO 9.4
+Micronaut framework 5 applications generated via the Micronaut CLI or [Micronaut Launch](https://launch.micronaut.io) use [Gradle 9.4.1](https://docs.gradle.org/current/release-notes.html). See the [Gradle 9.x upgrade guide](https://docs.gradle.org/current/userguide/upgrading_version_9.html#changes_9.4.1)
+
+### UPDATE MICRONAUT GRADLE PLUGINS TO 5.X
+Update [Micronaut Gradle Plugin](https://micronaut-projects.github.io/micronaut-gradle-plugin/latest/) to ` 5.0.0-M1`.
+
+Replace:
+
+```
+plugins {
+  id("io.micronaut.application") version “4.6.2”
+```
+
+With:
+
+```
+plugins {
+  id("io.micronaut.application") version "5.0.0-M1"
+```
+
+### Shadow Plugin
+Update [Shadow](https://plugins.gradle.org/plugin/com.gradleup.shadow) plugin to `9.4.1`.
+
+```
+plugins {
+  id("com.gradleup.shadow") version "9.4.1"
+```
+
+## Data
+
+There has been a breaking change to the [Embedded Fields Naming Strategy](https://micronaut-projects.github.io/micronaut-data/snapshot/guide/#breaks) in Micronaut Data. If you are using embedded fields, you will need to annotate with `@MappedProperty` to continue using the old naming convention. 
+
+For example: 
+
+```java
+@Embeddable
+public class TrainingPlanUserId {
+
+    @Relation(value = Relation.Kind.MANY_TO_ONE)
+    @MappedProperty("id_training_plan_id")
+    private final @Nullable TrainingPlan trainingPlan;
+
+    @Relation(value = Relation.Kind.MANY_TO_ONE)
+    @MappedProperty("id_user_id")
+    private final @Nullable User user;
+```
+
+## Test
+Artifact id of Test containers dependency has changed. For example, you should use `org.testcontainers:testcontainers-junit-jupiter` instead of `"org.testcontainers:junit-jupiter`. 
+
+## Micronaut Views
+
+[Turbo integration](https://micronaut-projects.github.io/micronaut-views/snapshot/guide/#turbo) has been moved to its own dependency. To use the Turbo integration, add the following dependency:
+
+```xml
+<dependency>
+    <groupId>io.micronaut.views</groupId>
+    <artifactId>micronaut-views-turbo</artifactId>
+</dependency>
+```
+
+The annotation `@TurboView` has been renamed to `@TurboStreamView`.
