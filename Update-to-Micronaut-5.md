@@ -68,3 +68,10 @@ Artifact id of Test containers dependency has changed. For example, you should u
 ```
 
 The annotation `@TurboView` has been renamed to `@TurboStreamView`.
+
+
+## Removed Modules
+
+Micronaut 5 no longer supports RxJava 2. Micronaut 5 users have two reactive options: [Project Reactor](https://micronaut-projects.github.io/micronaut-reactor/latest/guide/) or [RxJava 3](https://micronaut-projects.github.io/micronaut-rxjava3/latest/guide/).
+
+Micronaut 5 no longer supports MicroStream. Micronaut 5 users have the option to use [EclipseStore](https://micronaut-projects.github.io/micronaut-eclipsestore/latest/guide/)
