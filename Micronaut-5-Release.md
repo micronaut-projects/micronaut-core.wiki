@@ -4,6 +4,26 @@ Micronaut API have been migrated to the [JSpecify nullability annotations](https
 
 ## Modules
 
+### HTTP Server
+
+#### Servlet
+
+undertow: 2.3.19.Final → 2.3.24.Final
+tomcat: 11.0.11 → 11.0.21
+managed-jetty: 12.1.2 → 12.1.8
+
+### Cloud
+
+#### AWS
+
+#### Azure
+
+#### GCP
+
+#### Oracle
+
+
+
 ### Reactive Libraries
 
 #### Micronaut Reactor
