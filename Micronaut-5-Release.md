@@ -4,6 +4,21 @@ Micronaut 5 updates the supported languages to the following baselines:
 - [Apache Groovy 5](https://groovy-lang.org)
 - [Kotlin 2.3](https://kotlinlang.org/docs/whatsnew23.html)
 
+## GraalVM
+
+Micronaut 5 updates GraalVM to 25.0.2.
+
+
+## Test
+
+- [JUnit](https://junit.org): 5.14.0 → 6.0.3
+- [KoTest](https://kotest.io): 5.9.1 → 6.1.9
+- [Spock](https://spockframework.org): 2.3-groovy-4.0 → 2.4-groovy-5.0
+- [Mockito](https://site.mockito.org): 5.20.0 → 5.23.0
+- [Mockk](https://mockk.io): 1.13.17 → 1.14.9
+- [REST-assured](https://rest-assured.io): 5.5.6 → 6.0.0
+- [AssertJ](https://assertj.github.io/doc/): 3.27.4 → 3.27.7
+
 ## JSpecify Nullability Annotations
 
 Micronaut API have been migrated to the [JSpecify nullability annotations](https://jspecify.dev).
