@@ -45,6 +45,5 @@ Micronaut Logging updates to Log4j [`2.25.4`](https://logging.apache.org/log4j/2
 
 [Micronaut Spring](https://micronaut-projects.github.io/micronaut-spring/latest/guide/) updates to
  
-Spring Boot: 3.5.11 → 4.0.5
-
-Spring: 6.2.16 → 7.0.7
+- Spring Boot: 3.5.11 → 4.0.5
+- Spring: 6.2.16 → 7.0.7
