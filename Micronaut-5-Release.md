@@ -1,3 +1,9 @@
+Micronaut 5 updates the supported languages to the following baselines: 
+
+- Java 25
+- [Apache Groovy 5](https://groovy-lang.org)
+- [Kotlin 2.3](https://kotlinlang.org/docs/whatsnew23.html)
+
 ## JSpecify Nullability Annotations
 
 Micronaut API have been migrated to the [JSpecify nullability annotations](https://jspecify.dev).
