@@ -14,6 +14,26 @@ Tomcat: 11.0.11 → 11.0.21
 
 Managed-jetty: 12.1.2 → 12.1.8
 
+### Persistence
+
+#### SQL
+
+[Micronaut SQL](https://micronaut-projects.github.io/micronaut-sql/latest/guide/) adds the ability to [update JDBC datasource credentials at runtime without restarting the application](https://micronaut-projects.github.io/micronaut-sql/7.0.1-M2/guide/#jdbc-runtime-password-update), adds support for [SQLite](https://www.sqlite.org), [Oracle Session Program Auto-Configuration](https://micronaut-projects.github.io/micronaut-sql/7.0.1-M2/guide/#jdbc-connection-pools), and it updates to the latest versions: 
+
+- vertx: 4.5.24 → 5.0.11
+- jooq: 3.19.18 → 3.21.2
+- Hibernate-core: 6.6.49.Final → 7.3.2.Final
+- jdbi3-core: 3.49.6 → 3.52.1
+- ojdbc: 23.9.0.25.07 → 23.26.1.0.0
+- postgresql: 42.7.8 → 42.7.10
+- mariadb-driver: 3.5.6 → 3.5.8
+- mssql-jdbc: 12.10.1.jre11 → 13.4.0.jre11
+- Mysql-connector-j: 9.4.0 → 9.6.0
+- Hikari: 6.3.3 → 7.0.2
+- commons-dbcp2: 2.13.0 → 2.14.0
+- Tomcat JDBC: 11.0.12 → 11.0.21
+- Jakarta Persistence API: 3.1.0 → 3.2.0
+- H2: 2.3.232 → 2.4.240
 ### Cloud
 
 #### AWS
