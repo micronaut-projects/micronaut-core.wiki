@@ -82,6 +82,16 @@ Micronaut 5 no longer supports RxJava 2. Micronaut 5 users willing to use RxJava
 
 Micronaut Logging updates to Log4j [`2.25.4`](https://logging.apache.org/log4j/2.x/release-notes.html#release-notes-2-25-4)
 
+### Micrometer
+
+Third-Party Upgrades
+
+- [Micrometer](https://github.com/micrometer-metrics/micrometer): 1.15.4 → 1.16.5
+- micrometer-tracing: 1.5.4 → 1.6.5
+- metrics-core: 4.2.37 → 4.2.38
+- prometheus-metrics-exporter-pushgateway: 1.4.1 → 1.5.1
+- datasource-micrometer: 1.2.0 → 2.2.1
+
 ### Spring
 
 [Micronaut Spring](https://micronaut-projects.github.io/micronaut-spring/latest/guide/) updates to
