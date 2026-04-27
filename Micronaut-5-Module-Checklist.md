@@ -196,3 +196,7 @@ dependencies {
 - `com.fasterxml.jackson.databind.JsonMappingException` (root for databind exceptions) becomes `tools.jackson.databind.DatabindException`
 - `com.fasterxml.jackson.core.JsonProcessingException` becomes `tools.jackson.core.JacksonException`
 - `com.fasterxml.jackson.databind.exc.InvalidFormatException` becomes `tools.jackson.databind.exc.InvalidFormatException`
+
+Internal Micronaut Jackson Classes: 
+
+- `io.micronaut.jackson.env.JsonPropertySourceLoader` -> `io.micronaut.jackson.core.env.JsonPropertySourceLoader`
