@@ -6,10 +6,12 @@ Set `micronautVersion ` property in `gradle.properties`.
 
 `micronautVersion=5.0.0-M1`
 
-### UPDATE GRADLE TO 9.4
+### Gradle Applications
+
+#### UPDATE GRADLE TO 9.4
 Micronaut framework 5 applications generated via the Micronaut CLI or [Micronaut Launch](https://launch.micronaut.io) use [Gradle 9.4.1](https://docs.gradle.org/current/release-notes.html). See the [Gradle 9.x upgrade guide](https://docs.gradle.org/current/userguide/upgrading_version_9.html#changes_9.4.1)
 
-### UPDATE MICRONAUT GRADLE PLUGINS TO 5.X
+#### UPDATE MICRONAUT GRADLE PLUGINS TO 5.X
 Update [Micronaut Gradle Plugin](https://micronaut-projects.github.io/micronaut-gradle-plugin/latest/) to ` 5.0.0-M1`.
 
 Replace:
@@ -26,13 +28,50 @@ plugins {
   id("io.micronaut.application") version "5.0.0-M1"
 ```
 
-### Shadow Plugin
+#### Shadow Plugin
 Update [Shadow](https://plugins.gradle.org/plugin/com.gradleup.shadow) plugin to `9.4.1`.
 
 ```
 plugins {
   id("com.gradleup.shadow") version "9.4.1"
 ```
+
+
+### MAVEN APPLICATIONS
+
+#### MICRONAUT MAVEN PLUGIN
+
+The [Micronaut Maven Plugin](https://micronaut-projects.github.io/micronaut-maven-plugin/latest/) coordinate have change from io.micronaut.build:micronaut-maven-plugin to io.micronaut.maven:micronaut-maven-plugin
+
+#### VERSION UPDATE
+
+Set `micronaut.version property` in `pom.xml`.
+```xml
+  <parent>
+    <groupId>io.micronaut.platform</groupId>
+    <artifactId>micronaut-parent</artifactId>
+    <version>5.0.0-SNAPSHOT</version>
+  </parent>
+  <properties>
+   ...
+    <micronaut.version>5.0.0-SNAPSHOT</micronaut.version>
+  </properties>
+```
+
+#### SET SOURCE AND TARGET COMPATIBILITY TO 25
+[Micronaut Framework 5.0 sets the Java baseline to 25](https://micronaut.io/2026/04/27/micronaut-framework-5-0-with-java-25-baseline/).
+
+Set in `pom.xml` the following properties:
+
+```xml
+<properties>
+...
+    <jdk.version>25</jdk.version>
+    <release.version>25</release.version>
+...    
+</properties>
+```xml
+
 
 ## Data
 
