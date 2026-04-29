@@ -8,8 +8,8 @@ Set `micronautVersion ` property in `gradle.properties`.
 
 ### Gradle Applications
 
-#### UPDATE GRADLE TO 9.4
-Micronaut framework 5 applications generated via the Micronaut CLI or [Micronaut Launch](https://launch.micronaut.io) use [Gradle 9.4.1](https://docs.gradle.org/current/release-notes.html). See the [Gradle 9.x upgrade guide](https://docs.gradle.org/current/userguide/upgrading_version_9.html#changes_9.4.1)
+#### UPDATE GRADLE TO 9.5
+Micronaut framework 5 applications generated via the Micronaut CLI or [Micronaut Launch](https://launch.micronaut.io) use [Gradle 9.5.0](https://docs.gradle.org/9.5.0/release-notes.html). See the [Gradle 9.x upgrade guide](https://docs.gradle.org/current/userguide/upgrading_version_9.html).
 
 #### UPDATE MICRONAUT GRADLE PLUGINS TO 5.X
 Update [Micronaut Gradle Plugin](https://micronaut-projects.github.io/micronaut-gradle-plugin/latest/) to ` 5.0.0-M1`.
