@@ -118,7 +118,7 @@ public class TrainingPlanUserId {
     private final @Nullable User user;
 ```
 
-## Test
+## Testcontainers
 The Artifact id of Test containers dependencies has changed. For example, you should use `org.testcontainers:testcontainers-junit-jupiter` instead of `"org.testcontainers:junit-jupiter`. 
 
 ## Micronaut Views
