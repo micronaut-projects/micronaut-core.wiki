@@ -91,6 +91,10 @@ Set in `pom.xml` the following properties:
 </properties>
 ```
 
+## Nullability annotations. 
+
+[Micronaut 5 adopts the JSpecify nullability annotations](https://micronaut.io/2026/05/02/micronaut-5-adoption-of-the-jspecify-nullability-annotations/).
+
 ## Data
 
 There has been a breaking change to the [Embedded Fields Naming Strategy](https://micronaut-projects.github.io/micronaut-data/snapshot/guide/#breaks) in Micronaut Data. If you are using embedded fields, you will need to annotate with `@MappedProperty` to continue using the old naming convention. 
