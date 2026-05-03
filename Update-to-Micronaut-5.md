@@ -99,6 +99,29 @@ Set in `pom.xml` the following properties:
 
 With the release of Micronaut 5, [Micronaut Jackson Databind `micronaut-jackson-databind` uses Jackson 3](https://micronaut.io/2026/05/02/micronaut-5-adoption-of-the-jspecify-nullability-annotations/). 
 
+## Security
+
+
+The JSR 250 annotation mappers have been moved to a new module `micronaut-security-processor`. If you are using the `@RolesAllowed`, `@PermitAll`, or `@DenyAll` annotations, you will need to replace the annotation processor `micronaut-security-annotations` with `micronaut-security-processor`.
+
+Maven
+```xml
+<annotationProcessorPaths>
+    <path>
+        <groupId>io.micronaut.security</groupId>
+        <artifactId>micronaut-security-processor</artifactId>
+    </path>
+</annotationProcessorPaths>
+```
+
+Gradle
+
+```kotlin
+annotationProcessor("io.micronaut.security:micronaut-security-processor")
+
+```
+
+
 ## Data
 
 There has been a breaking change to the [Embedded Fields Naming Strategy](https://micronaut-projects.github.io/micronaut-data/snapshot/guide/#breaks) in Micronaut Data. If you are using embedded fields, you will need to annotate with `@MappedProperty` to continue using the old naming convention. 
