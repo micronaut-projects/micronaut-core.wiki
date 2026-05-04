@@ -58,10 +58,6 @@ plugins {
 
 ## MAVEN APPLICATIONS
 
-### MICRONAUT MAVEN PLUGIN
-
-The [Micronaut Maven Plugin](https://micronaut-projects.github.io/micronaut-maven-plugin/latest/) coordinate have change from io.micronaut.build:micronaut-maven-plugin to io.micronaut.maven:micronaut-maven-plugin
-
 #### VERSION UPDATE
 
 Set `micronaut.version property` in `pom.xml`.
@@ -120,7 +116,6 @@ Gradle
 annotationProcessor("io.micronaut.security:micronaut-security-processor")
 
 ```
-
 
 ## Data
 
