@@ -121,6 +121,11 @@ Third-Party Upgrades
 - prometheus-metrics-exporter-pushgateway: 1.4.1 → 1.5.1
 - datasource-micrometer: 1.2.0 → 2.2.1
 
+### GraphQL
+
+- GraphQL Java `22.4` -> `26.0`
+- GraphQL Java Extended Scalars `22.0` -> `24.0`
+
 ### gRPC
 
 - gRPC Java `1.75.0` -> `1.80.0`
