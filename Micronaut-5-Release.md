@@ -121,6 +121,12 @@ Third-Party Upgrades
 - prometheus-metrics-exporter-pushgateway: 1.4.1 → 1.5.1
 - datasource-micrometer: 1.2.0 → 2.2.1
 
+### gRPC
+
+- gRPC Java `1.75.0` -> `1.80.0`
+- Protobuf `3.25.8` -> `4.34.1`
+- gRPC Kotlin `1.4.3` -> `1.5.0`
+
 ### Spring
 
 [Micronaut Spring](https://micronaut-projects.github.io/micronaut-spring/latest/guide/) updates to
