@@ -117,6 +117,8 @@ annotationProcessor("io.micronaut.security:micronaut-security-processor")
 
 ```
 
+See [Micronaut Security Breaking Changes](https://micronaut-projects.github.io/micronaut-security/snapshot/guide/#breaks).
+
 ## Data
 
 There has been a breaking change to the [Embedded Fields Naming Strategy](https://micronaut-projects.github.io/micronaut-data/snapshot/guide/#breaks) in Micronaut Data. If you are using embedded fields, you will need to annotate with `@MappedProperty` to continue using the old naming convention. 
@@ -164,4 +166,3 @@ Micronaut 5 no longer supports MicroStream. Micronaut 5 users have the option to
 
 ### Breaking Changes
 
-- [Micronaut Security Breaking Changes](https://micronaut-projects.github.io/micronaut-security/snapshot/guide/#breaks)
