@@ -6,10 +6,16 @@ Micronaut 5 updates the supported languages to the following baselines:
 
 ## GraalVM
 
-Micronaut 5 updates GraalVM to 25.0.2.
+Micronaut 5 updates GraalVM to 25.0.3.
 
 
-## Servlet
+## Server
+
+### Ktor
+
+Micronaut Kotlin updates to [Ktor 3](https://ktor.io/changelog/3.0/).
+
+### Servlet
 
 
 Micronaut Servlet updates: 
