@@ -63,6 +63,10 @@ Tomcat: 11.0.11 → 11.0.21
 
 Managed-jetty: 12.1.2 → 12.1.8
 
+### Validation 
+
+Micronaut Hibernate validator updates Hibernate Validator from `8.0.2.Final` to `9.1.0.Final`.
+
 ### Persistence
 
 
