@@ -1,8 +1,8 @@
 Micronaut 5 updates the supported languages to the following baselines: 
 
-- Java 25
-- [Apache Groovy 5](https://groovy-lang.org)
-- [Kotlin 2.3](https://kotlinlang.org/docs/whatsnew23.html)
+- [Java 25](https://micronaut.io/2026/04/27/micronaut-framework-5-0-with-java-25-baseline/)
+- [Apache Groovy 5](https://micronaut.io/2026/04/28/micronaut-framework-5-0-supports-apache-groovy-5/)
+- [Kotlin 2.3](https://micronaut.io/2026/04/28/micronaut-framework-5-0-supports-kotlin-2-3/)
 
 ## GraalVM
 
