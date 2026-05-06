@@ -13,6 +13,10 @@ Micronaut 5 updates GraalVM to 25.0.2.
 
 A new module, [Micronaut JSON Schema configuration validator](https://micronaut-projects.github.io/micronaut-json-schema/snapshot/guide/#configurationValidator), eases application configuration validation and is integrated into the [Micronaut Maven Plugin](https://micronaut-projects.github.io/micronaut-maven-plugin/snapshot/examples/configuration-validation.html) and the [Micronaut Gradle Plugin](https://micronaut-projects.github.io/micronaut-gradle-plugin/5.0.0-M1/#configuration-validation).
 
+## Serialization
+
+[`@SerdeableGenerated`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/SerdeableGenerated.html), a new annotations, declares the compile-time generated serde contract for a [`Serdeable`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/Serdeable.html) type. 
+
 ## Test
 
 - [JUnit](https://junit.org): 5.14.0 → 6.0.3
