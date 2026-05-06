@@ -15,7 +15,11 @@ A new module, [Micronaut JSON Schema configuration validator](https://micronaut-
 
 ## Serialization
 
-[`@SerdeableGenerated`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/SerdeableGenerated.html), a new annotation, declares the compile-time generated serde contract for a [`Serdeable`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/Serdeable.html) type. 
+ - [`@SerdeableGenerated`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/SerdeableGenerated.html), a new annotation, declares the compile-time generated serde contract for a [`Serdeable`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/Serdeable.html) type. 
+  - Added broader format metadata support: pattern, shape, locale, timezone, lenient parsing, and radix. 
+  - Added serialization feature flags for nanosecond timestamps, zone IDs, unwrapped single-element arrays, and sorted map entries.
+  - Added deserialization feature flags for single-value-as-array, case-insensitive properties, unknown enum handling, timestamp precision, and context time zone adjustment.
+  - Added support for `@JsonEnumDefaultValue` with `@JsonFormat(with = READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE)`
 
 ## Test
 
@@ -29,7 +33,7 @@ A new module, [Micronaut JSON Schema configuration validator](https://micronaut-
 
 ## JSpecify Nullability Annotations
 
-Micronaut API have been migrated to the [JSpecify nullability annotations](https://jspecify.dev).
+Micronaut APIs have been migrated to the [JSpecify nullability annotations](https://jspecify.dev).
 
 ## Modules
 
