@@ -160,3 +160,8 @@ The annotation `@TurboView` has been renamed to `@TurboStreamView`.
 ### MicroStream
 Micronaut 5 no longer supports MicroStream. Micronaut 5 users have the option to use [EclipseStore](https://micronaut-projects.github.io/micronaut-eclipsestore/latest/guide/)
 
+
+
+### Breaking Changes
+
+- [Micronaut Security Breaking Changes](https://micronaut-projects.github.io/micronaut-security/snapshot/guide/#breaks)
