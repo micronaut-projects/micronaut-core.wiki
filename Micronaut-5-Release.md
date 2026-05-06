@@ -9,6 +9,16 @@ Micronaut 5 updates the supported languages to the following baselines:
 Micronaut 5 updates GraalVM to 25.0.2.
 
 
+## Servlet
+
+
+Micronaut Servlet updates: 
+
+- Jetty from `12.1.2` to `12.1.8`
+- Tomcat from `11.0.11` to `11.0.21`
+- Undertow from `2.3.19.Final` to `2.3.24.Final`
+
+
 ## Application Configuration Validation
 
 A new module, [Micronaut JSON Schema configuration validator](https://micronaut-projects.github.io/micronaut-json-schema/snapshot/guide/#configurationValidator), eases application configuration validation and is integrated into the [Micronaut Maven Plugin](https://micronaut-projects.github.io/micronaut-maven-plugin/snapshot/examples/configuration-validation.html) and the [Micronaut Gradle Plugin](https://micronaut-projects.github.io/micronaut-gradle-plugin/5.0.0-M1/#configuration-validation).
