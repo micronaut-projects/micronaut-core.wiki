@@ -141,6 +141,9 @@ Third-Party Upgrades
 - GraphQL Java `22.4` -> `26.0`
 - GraphQL Java Extended Scalars `22.0` -> `24.0`
 
+### MQTT
+
+It updates the HiveMQ MQTT Client from `1.3.10` to `1.3.14`.
 
 ### Pulsar
 
