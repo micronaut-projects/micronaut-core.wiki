@@ -96,7 +96,7 @@ Micronaut Hibernate validator updates Hibernate Validator from `8.0.2.Final` to 
 
 #### Eclipsestore
 
-Micronaut EclipseStore updates from `1.4.0` to `4.0.1`. It adds Google Cloud Firestore storage target support.
+The module updates EclipseStore from `1.4.0` to [`4.0.1`](https://github.com/eclipse-store/store/releases/tag/4.0.1). It adds Google Cloud Firestore storage target support.
 
 
 ### Cloud
