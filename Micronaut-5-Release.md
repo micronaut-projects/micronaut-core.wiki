@@ -136,6 +136,16 @@ Third-Party Upgrades
 - prometheus-metrics-exporter-pushgateway: 1.4.1 → 1.5.1
 - datasource-micrometer: 1.2.0 → 2.2.1
 
+
+### Cache
+
+It updates: 
+
+- Caffeine from `3.2.1` to `3.2.4`.
+- Ehcache from `3.10.8` to `3.12.0`.
+- Hazelcast from `5.3.7` to `5.6.0`.
+- Infinispan from `15.2.4.Final` to `16.1.4`.
+
 ### GraphQL
 
 - GraphQL Java `22.4` -> `26.0`
