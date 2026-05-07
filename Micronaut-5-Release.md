@@ -146,6 +146,14 @@ It updates:
 - Hazelcast from `5.3.7` to `5.6.0`.
 - Infinispan from `15.2.4.Final` to `16.1.4`.
 
+### JMS
+
+It updates: 
+
+- ActiveMQ Classic from `6.1.6` to `6.2.5`.
+- ActiveMQ Artemis Jakarta client from `2.41.0` to `2.53.0`.
+- Apache Commons Pool from `2.12.1` to `2.13.1`.
+
 ### GraphQL
 
 - GraphQL Java `22.4` -> `26.0`
