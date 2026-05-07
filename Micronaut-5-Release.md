@@ -94,6 +94,11 @@ Micronaut Hibernate validator updates Hibernate Validator from `8.0.2.Final` to 
 
 [MongoDB Java Driver](https://github.com/mongodb/mongo-java-driver) upgrades from `4.11.5` -> `5.7.0`.
 
+#### Eclipsestore
+
+Micronaut EclipseStore updates from `1.4.0` to `4.0.1`. It adds Google Cloud Firestore storage target support.
+
+
 ### Cloud
 
 #### AWS
