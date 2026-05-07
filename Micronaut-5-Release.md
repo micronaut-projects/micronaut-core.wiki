@@ -141,6 +141,11 @@ Third-Party Upgrades
 - GraphQL Java `22.4` -> `26.0`
 - GraphQL Java Extended Scalars `22.0` -> `24.0`
 
+
+### Pulsar
+
+It updates [Apache Pulsar](https://github.com/apache/pulsar) Java Client from `3.3.9` to `4.2.1`.
+
 ### gRPC
 
 - gRPC Java `1.75.0` -> `1.80.0`
