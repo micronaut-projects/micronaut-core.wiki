@@ -9,6 +9,11 @@ Micronaut 5 updates the supported languages to the following baselines:
 Micronaut 5 updates GraalVM to 25.0.3.
 
 
+## Core
+
+Micronaut 5 adds support for `jakarta.annotation.Priority`, mapping it to Micronaut's bean and HTTP filter ordering semantics.
+
+
 ## Server
 
 ### Ktor
