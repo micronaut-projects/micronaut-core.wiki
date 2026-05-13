@@ -1,18 +1,44 @@
-Micronaut 5 updates the supported languages to the following baselines: 
-
+Micronaut 5 updates to the following baselines: 
 - [Java 25](https://micronaut.io/2026/04/27/micronaut-framework-5-0-with-java-25-baseline/)
 - [Apache Groovy 5](https://micronaut.io/2026/04/28/micronaut-framework-5-0-supports-apache-groovy-5/)
 - [Kotlin 2.3](https://micronaut.io/2026/04/28/micronaut-framework-5-0-supports-kotlin-2-3/)
 
 ## GraalVM
+Micronaut 5 updates [GraalVM](https://graalvm.org) to 25.0.3.
 
-Micronaut 5 updates GraalVM to 25.0.3.
+## Core Changes
 
+### Internals
 
-## Core
+The IoC container and compile-time infrastructure have received substantial work in Micronaut 5. Bean resolution, qualifier handling, replacement metadata, eager initialization, and runtime annotation processing were refined to reduce runtime work and improve predictability.
 
-Micronaut 5 adds support for `jakarta.annotation.Priority`, mapping it to Micronaut's bean and HTTP filter ordering semantics.
+The bean context was reworked in several areas during the Micronaut 5 development cycle, including precomputed bean indexes, compile-time `@Replaces` handling, and broader bean context optimizations. Together, these changes continue Micronaut's focus on startup performance and low runtime overhead.
 
+### HTTP
+On the HTTP side, [HTTP/3 support](https://docs.micronaut.io/snapshot/guide/#http3Server) on the Netty stack was promoted to stable. Micronaut 5 also includes a multipart/form handling refactor that introduces a lower-level, more server-independent form API and improves resource management in higher-level binders. See [Forms](https://docs.micronaut.io/snapshot/guide/#form), [Detailed Form API](https://docs.micronaut.io/snapshot/guide/#formCapable), and [File Uploads](https://docs.micronaut.io/snapshot/guide/#uploads).
+
+### JSpecify Nullability Annotations
+
+The framework APIs now embrace [nullability annotations](https://docs.micronaut.io/snapshot/guide/#nullabilityAnnotations) and specifically [JSpecify nullability annotations](https://docs.micronaut.io/snapshot/guide/#jspecify), with `@NullMarked` adoption across the codebase and stronger static analysis integration. The result is clearer API contracts, improved Kotlin interoperability, and better IDE feedback.
+
+### Resilience and Context Propagation
+
+In addition to the existing annotation-driven model documented in [Retry Advice](https://docs.micronaut.io/snapshot/guide/#retry), Micronaut 5 offers[programmatic retry](https://docs.micronaut.io/snapshot/guide/#_programmatic_retry) and [circuit breaker APIs](https://docs.micronaut.io/snapshot/guide/#_programmatic_circuit_breaker). This makes it possible to define typed retry and circuit breaker policies in code and reuse them for synchronous, reactive, and asynchronous flows.
+
+### Configuration Support
+
+Micronaut 5 supports config imports and a [`PropertySourceImporter ` SPI](https://docs.micronaut.io/snapshot/api/io/micronaut/context/env/PropertySourceImporter.html), enabling configuration loading from sources such as files, classpath locations, environment variables, config trees, and custom importer implementations. See [Importing Additional Configuration](https://docs.micronaut.io/snapshot/guide/#configImport), [Implementing a Custom PropertySourceImporter](https://docs.micronaut.io/snapshot/guide/#customPropertySourceImporter), and [Externalized Configuration with PropertySources](https://docs.micronaut.io/snapshot/guide/#propertySource).
+
+This new approach deprecates the [Bootstrap Configuration](https://docs.micronaut.io/snapshot/guide/#bootstrap) support, which may be removed in Micronaut 6.
+
+### `@Priority` 
+
+Micronaut 5 adds support for `jakarta.annotation.Priority`, mapping it to 
+Micronaut's bean and HTTP filter ordering semantics.
+
+## Jackson 3
+
+With the release of Micronaut 5, [Micronaut Jackson Databind (`micronaut-jackson-databind`) updates to Jackson 3](https://micronaut.io/2026/05/01/micronaut-framework-5-with-jackson-3/).
 
 ## Server
 
@@ -34,6 +60,8 @@ Micronaut Servlet updates:
 
 A new module, [Micronaut JSON Schema configuration validator](https://micronaut-projects.github.io/micronaut-json-schema/snapshot/guide/#configurationValidator), eases application configuration validation and is integrated into the [Micronaut Maven Plugin](https://micronaut-projects.github.io/micronaut-maven-plugin/snapshot/examples/configuration-validation.html) and the [Micronaut Gradle Plugin](https://micronaut-projects.github.io/micronaut-gradle-plugin/5.0.0-M1/#configuration-validation).
 
+This module relies on the capability introduced in Micronaut 5 to generate JSON Schema documents from `@ConfigurationProperties`.
+
 ## Serialization
 
  - [`@SerdeableGenerated`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/SerdeableGenerated.html), a new annotation, declares the compile-time generated serde contract for a [`Serdeable`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/Serdeable.html) type. 
@@ -52,9 +80,6 @@ A new module, [Micronaut JSON Schema configuration validator](https://micronaut-
 - [REST-assured](https://rest-assured.io): 5.5.6 → 6.0.0
 - [AssertJ](https://assertj.github.io/doc/): 3.27.4 → 3.27.7
 
-## JSpecify Nullability Annotations
-
-Micronaut APIs have been migrated to the [JSpecify nullability annotations](https://jspecify.dev).
 
 ## Modules
 
@@ -77,7 +102,7 @@ Micronaut Hibernate validator updates Hibernate Validator from `8.0.2.Final` to 
 
 #### SQL
 
-[Micronaut SQL](https://micronaut-projects.github.io/micronaut-sql/latest/guide/) adds the ability to [update JDBC datasource credentials at runtime without restarting the application](https://micronaut-projects.github.io/micronaut-sql/7.0.1-M2/guide/#jdbc-runtime-password-update), adds support for [SQLite](https://www.sqlite.org), [Oracle Session Program Auto-Configuration](https://micronaut-projects.github.io/micronaut-sql/7.0.1-M2/guide/#jdbc-connection-pools), and it updates to the latest versions: 
+[Micronaut SQL](https://micronaut-projects.github.io/micronaut-sql/latest/guide/) adds the ability to [update JDBC datasource credentials at runtime without restarting the application](https://micronaut-projects.github.io/micronaut-sql/7.0.1-M2/guide/#jdbc-runtime-password-update), adds support for [SQLite](https://www.sqlite.org), [Oracle Session Program Auto-Configuration](https://micronaut-projects.github.io/micronaut-sql/7.0.1-M2/guide/#jdbc-connection-pools), and updates to the latest versions: 
 
 - vertx: 4.5.24 → 5.0.11
 - jooq: 3.19.18 → 3.21.2
@@ -161,8 +186,8 @@ It updates:
 
 ### GraphQL
 
-- GraphQL Java `22.4` -> `26.0`
-- GraphQL Java Extended Scalars `22.0` -> `24.0`
+- GraphQL Java `22.4` -> `26.0.`
+- GraphQL Java Extended Scalars `22.0` -> `24.0.`
 
 ### MQTT
 
