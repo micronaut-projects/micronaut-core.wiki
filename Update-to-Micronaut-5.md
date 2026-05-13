@@ -8,7 +8,7 @@ If you build defines the [Java version compatibility](https://docs.gradle.org/cu
 
 Set `micronautVersion ` property in `gradle.properties`.
 
-`micronautVersion=5.0.0-M3`
+`micronautVersion=5.0.0-RC1`
 
 ### UPDATE GRADLE TO 9.5
 Micronaut framework 5 applications generated via the Micronaut CLI or [Micronaut Launch](https://launch.micronaut.io) use [Gradle 9.5.0](https://docs.gradle.org/9.5.0/release-notes.html). See the [Gradle 9.x upgrade guide](https://docs.gradle.org/current/userguide/upgrading_version_9.html).
@@ -65,11 +65,11 @@ Set `micronaut.version property` in `pom.xml`.
   <parent>
     <groupId>io.micronaut.platform</groupId>
     <artifactId>micronaut-parent</artifactId>
-    <version>5.0.0-SNAPSHOT</version>
+    <version>5.0.0-RC1</version>
   </parent>
   <properties>
    ...
-    <micronaut.version>5.0.0-SNAPSHOT</micronaut.version>
+    <micronaut.version>5.0.0-RC1</micronaut.version>
   </properties>
 ```
 
