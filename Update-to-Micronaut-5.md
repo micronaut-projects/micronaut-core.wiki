@@ -154,6 +154,31 @@ The Artifact id of Test containers dependencies has changed. For example, you sh
 
 The annotation `@TurboView` has been renamed to `@TurboStreamView`.
 
+## EclipseStore
+
+
+EclipseStore annotation mappers have been moved from `micronaut-eclipsestore-annotations` to a new module `micronaut-eclipsestore-processor`.
+
+
+Maven
+```xml
+<annotationProcessorPaths>
+    <path>
+        <groupId>io.micronaut.eclipsestore</groupId>
+        <artifactId>micronaut-eclipsestore-processor</artifactId>
+    </path>
+</annotationProcessorPaths>
+```
+
+Gradle
+
+```kotlin
+annotationProcessor("io.micronaut.eclipsestore:micronaut-eclipsestore-processor")
+
+```
+
+See [Micronaut Eclipsestore Breaking Changes](https://micronaut-projects.github.io/micronaut-eclipsestore/snapshot/guide/#breaks).
+
 ## Removed Modules
 
 ### RxJava2
@@ -161,6 +186,8 @@ The annotation `@TurboView` has been renamed to `@TurboStreamView`.
 
 ### MicroStream
 Micronaut 5 no longer supports MicroStream. Micronaut 5 users have the option to use [EclipseStore](https://micronaut-projects.github.io/micronaut-eclipsestore/latest/guide/)
+
+
 
 
 
