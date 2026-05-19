@@ -138,6 +138,8 @@ public class TrainingPlanUserId {
     private final @Nullable User user;
 ```
 
+You can enable the previous embedded field naming strategy setting the system property `micronaut.data.embedded.naming.strategy=LEGACY`.
+
 ## Testcontainers
 The Artifact id of Test containers dependencies has changed. For example, you should use `org.testcontainers:testcontainers-junit-jupiter` instead of `"org.testcontainers:junit-jupiter`. 
 
