@@ -184,6 +184,8 @@ The module updates EclipseStore from `1.4.0` to [`4.0.1`](https://github.com/ecl
 ### Kubernetes
 [Micronaut Kubernetes](https://micronaut-projects.github.io/micronaut-kubernetes/snapshot/guide/) updates to [Kubernetes Java client](https://github.com/kubernetes-client/java) `26.0.0`. 
 
+The Kubernetes module also gains support for [Configuration Import via Kubernetes ConfigMaps, Secrets or Mounted Volumes](https://micronaut-projects.github.io/micronaut-kubernetes/latest/guide/#config-import).
+
 ### AWS
 [Micronaut AWS](https://micronaut-projects.github.io/micronaut-aws/snapshot/guide/) updates AWS SDK v2 to `2.44.7`, AWS Lambda Java Serialization to 1.4.0`, and runtime interface client to `2.10.1`.
 
@@ -285,6 +287,8 @@ Micronaut 5 no longer supports RxJava 2. Micronaut 5 users willing to use RxJava
 
 ### Kafka
 [Micronaut Kafka](https://micronaut-projects.github.io/micronaut-kafka/snapshot/guide/) updates to [Apache Kafka](https://github.com/apache/kafka) `4.2.0`.
+
+The Kafka module receives a number of enhancements including per-class consumer strategies, a Kafka consumer bean scope and support for graceful shutdown.
 
 ### RABBITMQ
 [Micronaut RabbitMQ](https://micronaut-projects.github.io/micronaut-rabbitmq/snapshot/guide/) updates the [RabbitMQ Java client](https://github.com/rabbitmq/rabbitmq-java-client) to `5.30.0`.
