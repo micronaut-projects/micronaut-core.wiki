@@ -88,7 +88,7 @@ Micronaut Logging updates to Log4j [`2.25.4`](https://logging.apache.org/log4j/2
 
 [Micronaut Serialization](https://micronaut-projects.github.io/micronaut-serialization/snapshot/guide/) adds:
 
- - [`@SerdeableGenerated`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/SerdeableGenerated.html), a new annotation, declares the compile-time generated serde contract for a [`Serdeable`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/Serdeable.html) type. 
+ - Serializers and Deserializers are now generated at build time with SourceGen, improving performance. The [`@SerdeableGenerated`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/SerdeableGenerated.html) annotation, declares the compile-time generated serde contract for a [`Serdeable`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/Serdeable.html) type. 
   - Broader format metadata support: pattern, shape, locale, timezone, lenient parsing, and radix. 
   - Serialization feature flags for nanosecond timestamps, zone IDs, unwrapped single-element arrays, and sorted map entries.
   - Deserialization feature flags for single-value-as-array, case-insensitive properties, unknown enum handling, timestamp precision, and context time zone adjustment.
