@@ -340,7 +340,7 @@ It updates:
 
 ---
 
-## HOW TO UPGRADE TO MICRONAUT FRAMEWORK 4?
+## HOW TO UPGRADE TO MICRONAUT FRAMEWORK 5?
 We have published an [upgrade to Micronaut framework 5 guide](https://github.com/micronaut-projects/micronaut-core/wiki/Update-to-Micronaut-5) to help you upgrade your Micronaut applications.
 
 # NEXT STEPS
