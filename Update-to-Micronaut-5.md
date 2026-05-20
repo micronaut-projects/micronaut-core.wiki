@@ -8,13 +8,13 @@ If you build defines the [Java version compatibility](https://docs.gradle.org/cu
 
 Set `micronautVersion ` property in `gradle.properties`.
 
-`micronautVersion=5.0.0-RC1`
+`micronautVersion=5.0.0`
 
 ### UPDATE GRADLE TO 9.5
 Micronaut framework 5 applications generated via the Micronaut CLI or [Micronaut Launch](https://launch.micronaut.io) use [Gradle 9.5.0](https://docs.gradle.org/9.5.0/release-notes.html). See the [Gradle 9.x upgrade guide](https://docs.gradle.org/current/userguide/upgrading_version_9.html).
 
 ### UPDATE MICRONAUT GRADLE PLUGINS TO 5.X
-Update [Micronaut Gradle Plugin](https://micronaut-projects.github.io/micronaut-gradle-plugin/latest/) to ` 5.0.0-M1`.
+Update [Micronaut Gradle Plugin](https://micronaut-projects.github.io/micronaut-gradle-plugin/latest/) to `5.0.0`.
 
 Replace:
 
@@ -27,7 +27,7 @@ With:
 
 ```
 plugins {
-  id("io.micronaut.application") version "5.0.0-M1"
+  id("io.micronaut.application") version "5.0.0"
 ```
 
 ### Shadow Plugin
@@ -65,11 +65,11 @@ Set `micronaut.version property` in `pom.xml`.
   <parent>
     <groupId>io.micronaut.platform</groupId>
     <artifactId>micronaut-parent</artifactId>
-    <version>5.0.0-RC1</version>
+    <version>5.0.0</version>
   </parent>
   <properties>
    ...
-    <micronaut.version>5.0.0-RC1</micronaut.version>
+    <micronaut.version>5.0.0</micronaut.version>
   </properties>
 ```
 
@@ -188,10 +188,3 @@ See [Micronaut Eclipsestore Breaking Changes](https://micronaut-projects.github.
 
 ### MicroStream
 Micronaut 5 no longer supports MicroStream. Micronaut 5 users have the option to use [EclipseStore](https://micronaut-projects.github.io/micronaut-eclipsestore/latest/guide/)
-
-
-
-
-
-### Breaking Changes
-
