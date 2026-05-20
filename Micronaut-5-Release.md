@@ -1,5 +1,13 @@
-{{TOC}}
+The Micronaut Foundation is excited to announce the general availability (GA) release of [Micronaut](https://micronaut.io) framework 5!
 
+**Latest Versions**
+
+As adversaries leverage AI for zero-day exploits, it is crucial to keep open-source frameworks and your application code up to date. Micronaut follows [semantic versioning](https://semver.org/). Micronaut 4, the previous major framework release, was [introduced almost 3 years ago](https://micronaut.io/2023/07/14/micronaut-framework-4-0-0-released/). Thus, Micronaut 5 represents a long-overdue opportunity to update the framework to the latest major versions of all transitive dependencies across the more than 70 modules Micronaut includes. We have done that, as you will discover in these release notes. 
+
+**Build-Time and Speed**
+
+We have, of course, also taken the opportunity to continue improving the framework's internals, maintaining alignment with its core values. Do as much as possible during build time and keep making it faster and faster.  
+ 
 ## Languages' Baselines
 
 Micronaut 5 updates to the following baselines: 
@@ -18,11 +26,7 @@ The IoC container and compile-time infrastructure have received substantial work
 
 The bean context was reworked in several areas during the Micronaut 5 development cycle, including precomputed bean indexes, compile-time `@Replaces` handling, and broader bean context optimizations. Together, these changes continue Micronaut's focus on startup performance and low runtime overhead.
 
-
-#### `@Priority` 
-
-Micronaut 5 adds support for `jakarta.annotation.Priority`, mapping it to 
-Micronaut's bean and HTTP filter ordering semantics.
+Micronaut 5 adds support for `jakarta.annotation.Priority`, mapping it to Micronaut's bean and HTTP filter ordering semantics.
 
 ### HTTP
 On the HTTP side, [HTTP/3 support](https://docs.micronaut.io/snapshot/guide/#http3Server) on the Netty stack was promoted to stable. Micronaut 5 also includes a multipart/form handling refactor that introduces a lower-level, more server-independent form API and improves resource management in higher-level binders. See [Forms](https://docs.micronaut.io/snapshot/guide/#form), [Detailed Form API](https://docs.micronaut.io/snapshot/guide/#formCapable), and [File Uploads](https://docs.micronaut.io/snapshot/guide/#uploads).
@@ -33,7 +37,9 @@ The framework APIs now embrace [nullability annotations](https://docs.micronaut.
 
 ### Resilience and Context Propagation
 
-In addition to the existing annotation-driven model documented in [Retry Advice](https://docs.micronaut.io/snapshot/guide/#retry), Micronaut 5 offers[programmatic retry](https://docs.micronaut.io/snapshot/guide/#_programmatic_retry) and [circuit breaker APIs](https://docs.micronaut.io/snapshot/guide/#_programmatic_circuit_breaker). This makes it possible to define typed retry and circuit breaker policies in code and reuse them for synchronous, reactive, and asynchronous flows.
+In addition to the existing annotation-driven model documented in [Retry Advice](https://docs.micronaut.io/snapshot/guide/#retry), Micronaut 5 offers [programmatic retry](https://docs.micronaut.io/snapshot/guide/#_programmatic_retry) and [circuit breaker APIs](https://docs.micronaut.io/snapshot/guide/#_programmatic_circuit_breaker). These changes enable defining typed retry and circuit breaker policies in code and reusing them for synchronous, reactive, and asynchronous flows.
+
+---
 
 ## Configuration
 
@@ -46,34 +52,33 @@ This new approach deprecates the [Bootstrap Configuration](https://docs.micronau
 
 ### Application Configuration Validation
 
-A new module, [Micronaut JSON Schema configuration validator](https://micronaut-projects.github.io/micronaut-json-schema/snapshot/guide/#configurationValidator), eases application configuration validation and is integrated into the [Micronaut Maven Plugin](https://micronaut-projects.github.io/micronaut-maven-plugin/snapshot/examples/configuration-validation.html) and the [Micronaut Gradle Plugin](https://micronaut-projects.github.io/micronaut-gradle-plugin/5.0.0-M1/#configuration-validation).
+A new module, [Micronaut JSON Schema configuration validator](https://micronaut-projects.github.io/micronaut-json-schema/snapshot/guide/#configurationValidator), eases application configuration validation and is integrated into the [Micronaut Maven Plugin](https://micronaut-projects.github.io/micronaut-maven-plugin/snapshot/examples/configuration-validation.html) and the [Micronaut Gradle Plugin](https://micronaut-projects.github.io/micronaut-gradle-plugin/5.0.0/#configuration-validation).
 
 This module relies on the capability introduced in Micronaut 5 to generate JSON Schema documents from `@ConfigurationProperties`.
 
+[Micronaut JSON Schema](https://micronaut-projects.github.io/micronaut-json-schema/snapshot/guide/) updates [`com.networknt:json-schema-validator`](https://github.com/networknt/json-schema-validator) to `3.0.2`.
+
+## Logging
+
+Micronaut Logging updates to Log4j [`2.25.4`](https://logging.apache.org/log4j/2.x/release-notes.html#release-notes-2-25-4)
+
 ---
 
-## Validation 
-[Micronaut Hibernate Validator](https://micronaut-projects.github.io/micronaut-hibernate-validator/snapshot/guide/) updates [Hibernate Validator](https://hibernate.org/validator/) to `9.1.0.Final`.
+## Dev & Test
 
----
+### Control Panel
+[Micronaut Control Panel](https://micronaut-projects.github.io/micronaut-control-panel/snapshot/guide/) gets a fresh look, and it adds panels for [Cache](https://micronaut-projects.github.io/micronaut-control-panel/snapshot/guide/#cache), [DataSource](https://micronaut-projects.github.io/micronaut-control-panel/snapshot/guide/#datasource), [Hibernate](https://micronaut-projects.github.io/micronaut-control-panel/snapshot/guide/#hibernate), and [Kafka Streams](https://micronaut-projects.github.io/micronaut-control-panel/snapshot/guide/#kafka).
 
-## Security
-[Micronaut Security](https://micronaut-projects.github.io/micronaut-security/snapshot/guide/) updates [Nimbus JOSE JWT](https://connect2id.com/products/nimbus-jose-jwt) to `10.9`.
+### Test
+[Micronaut Test](https://micronaut-projects.github.io/micronaut-test/snapshot/guide/) updates:
 
-The JSR 250 annotation mappers have been moved to a new module `io.micronaut.security:micronaut-security-processor`.
-
-New security context API/SPI was added: [SecurityContext](https://micronaut-projects.github.io/micronaut-security/snapshot/api/io/micronaut/security/context/SecurityContext.html), [SecurityContextHolder](https://micronaut-projects.github.io/micronaut-security/snapshot/api/io/micronaut/security/context/SecurityContextHolder.html), and [SecurityContextSupplier](https://micronaut-projects.github.io/micronaut-security/snapshot/api/io/micronaut/security/context/SecurityContextSupplier.html), with request-backed behavior wired through SecurityFilter.
-
-
-## Test
-
-- [JUnit](https://junit.org): 5.14.0 → 6.0.3
-- [KoTest](https://kotest.io): 5.9.1 → 6.1.9
-- [Spock](https://spockframework.org): 2.3-groovy-4.0 → 2.4-groovy-5.0
-- [Mockito](https://site.mockito.org): 5.20.0 → 5.23.0
-- [Mockk](https://mockk.io): 1.13.17 → 1.14.9
-- [REST-assured](https://rest-assured.io): 5.5.6 → 6.0.0
-- [AssertJ](https://assertj.github.io/doc/): 3.27.4 → 3.27.7
+- [JUnit](https://junit.org) to `6.0.3`.
+- [KoTest](https://kotest.io) to `6.1.9`.
+- [Spock](https://spockframework.org) to `2.4-groovy-5.0`.
+- [Mockito](https://site.mockito.org) to `5.23.0`. 
+- [Mockk](https://mockk.io) to `1.14.9`.
+- [REST-assured](https://rest-assured.io) to `6.0.0`.
+- [AssertJ](https://assertj.github.io/doc/): updates to `3.27.7`. 
 
 ---
 
@@ -81,15 +86,17 @@ New security context API/SPI was added: [SecurityContext](https://micronaut-proj
 
 ### Micronaut Serialization
 
+[Micronaut Serialization](https://micronaut-projects.github.io/micronaut-serialization/snapshot/guide/) adds:
+
  - [`@SerdeableGenerated`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/SerdeableGenerated.html), a new annotation, declares the compile-time generated serde contract for a [`Serdeable`](https://micronaut-projects.github.io/micronaut-serialization/snapshot/api/io/micronaut/serde/annotation/Serdeable.html) type. 
-  - Added broader format metadata support: pattern, shape, locale, timezone, lenient parsing, and radix. 
-  - Added serialization feature flags for nanosecond timestamps, zone IDs, unwrapped single-element arrays, and sorted map entries.
-  - Added deserialization feature flags for single-value-as-array, case-insensitive properties, unknown enum handling, timestamp precision, and context time zone adjustment.
-  - Added support for `@JsonEnumDefaultValue` with `@JsonFormat(with = READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE)`
+  - Broader format metadata support: pattern, shape, locale, timezone, lenient parsing, and radix. 
+  - Serialization feature flags for nanosecond timestamps, zone IDs, unwrapped single-element arrays, and sorted map entries.
+  - Deserialization feature flags for single-value-as-array, case-insensitive properties, unknown enum handling, timestamp precision, and context time zone adjustment.
+  - Support for `@JsonEnumDefaultValue` with `@JsonFormat(with = READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE)`
 
 ### Jackson 3
 
-With the release of Micronaut 5, [Micronaut Jackson Databind (`micronaut-jackson-databind`) updates to Jackson 3](https://micronaut.io/2026/05/01/micronaut-framework-5-with-jackson-3/).
+With the release of Micronaut 5, [Micronaut Jackson Databind updates to Jackson 3](https://micronaut.io/2026/05/01/micronaut-framework-5-with-jackson-3/).
 
 ---
 
@@ -106,14 +113,6 @@ Micronaut Servlet updates the following server runtime dependencies:
 - [Apache Tomcat](https://tomcat.apache.org) to `11.0.21`
 - [Eclipse Jetty](https://jetty.org) to `12.1.8`
 
-
----
-
-## API
-
-### JAX-RS
-[Micronaut JAX-RS](https://micronaut-projects.github.io/micronaut-jaxrs/snapshot/guide/) updates to Jakarta REST API `4.0.0`.
-
 ---
 
 ## Persistence
@@ -123,28 +122,28 @@ Micronaut Servlet updates the following server runtime dependencies:
 
 ### SQL
 
-[Micronaut SQL](https://micronaut-projects.github.io/micronaut-sql/snapshot/guide/) adds the ability to [update JDBC datasource credentials at runtime without restarting the application](https://micronaut-projects.github.io/micronaut-sql/7.0.1-M2/guide/#jdbc-runtime-password-update), adds support for [SQLite](https://www.sqlite.org), [Oracle Session Program Auto-Configuration](https://micronaut-projects.github.io/micronaut-sql/7.0.1-M2/guide/#jdbc-connection-pools), and updates to the latest versions: 
+[Micronaut SQL](https://micronaut-projects.github.io/micronaut-sql/snapshot/guide/) adds the ability to [update JDBC datasource credentials at runtime without restarting the application](https://micronaut-projects.github.io/micronaut-sql/snapshot/guide/#jdbc-runtime-password-update), adds support for [SQLite](https://www.sqlite.org), [Oracle Session Program Auto-Configuration](https://micronaut-projects.github.io/micronaut-sql/snapshot/guide/#jdbc-connection-pools), and updates to the latest versions: 
 
-- vertx: 4.5.24 → 5.0.11
-- jooq: 3.19.18 → 3.21.2
-- Hibernate-core: 6.6.49.Final → 7.3.2.Final
-- jdbi3-core: 3.49.6 → 3.52.1
-- ojdbc: 23.9.0.25.07 → 23.26.1.0.0
-- postgresql: 42.7.8 → 42.7.10
-- mariadb-driver: 3.5.6 → 3.5.8
-- mssql-jdbc: 12.10.1.jre11 → 13.4.0.jre11
-- Mysql-connector-j: 9.4.0 → 9.6.0
-- Hikari: 6.3.3 → 7.0.2
-- commons-dbcp2: 2.13.0 → 2.14.0
-- Tomcat JDBC: 11.0.12 → 11.0.21
-- Jakarta Persistence API: 3.1.0 → 3.2.0
-- H2: 2.3.232 → 2.4.240
+- vertx to `5.0.11`.
+- jooq to `3.21.2`. 
+- Hibernate-core to `7.3.2.Final`.
+- jdbi3-core to `3.52.1`.
+- ojdbc to `23.26.1.0.0`.
+- postgresql to `42.7.10`.
+- mariadb-driver to `3.5.8`.
+- mssql-jdbc to `13.4.0.jre11`.
+- Mysql-connector-j to `9.6.0`. 
+- Hikari to `7.0.2`. 
+- commons-dbcp2 to `2.14.0`
+- Tomcat JDBC to `11.0.21`.
+- Jakarta Persistence API to `3.2.0`.
+- H2 to `2.4.240`.
 
 ### R2DBC
 [Micronaut R2DBC](https://micronaut-projects.github.io/micronaut-r2dbc/snapshot/guide/) adds Google Cloud SQL R2DBC PostgreSQL support, and it updates the R2DBC drivers, including H2 from `1.0.0` to  `1.1.0`, MariaDB from `1.3.0` to `1.4.0`, MSSQL from `1.0.3` to `1.0.4`, MySQL from `1.4.1` to `1.4.2`, PostgreSQL from `1.1.0` to `1.1.1`.
 
 ### MongoDB
-[MongoDB Java Driver](https://github.com/mongodb/mongo-java-driver) upgrades from `4.11.5` -> `5.7.0`.
+[MongoDB Java Driver](https://github.com/mongodb/mongo-java-driver) upgrades to `5.7.0`.
 
 A new module, `io.micronaut.mongodb:micronaut-mongo-coroutine`, adds Kotlin coroutine MongoDB driver support.
 
@@ -157,6 +156,9 @@ The module updates EclipseStore from `1.4.0` to [`4.0.1`](https://github.com/ecl
 ### Redis
 
 [Micronaut Redis](https://micronaut-projects.github.io/micronaut-redis/snapshot/guide/) adds [Pub/Sub Messaging support](https://micronaut-projects.github.io/micronaut-redis/snapshot/guide/#pubsub), and it updates the [Lettuce Java Redis client](https://github.com/redis/lettuce) to `7.5.1`.
+
+### Neo4J
+[Micronaut Neo4J](https://micronaut-projects.github.io/micronaut-neo4j/snapshot/guide/) updates the [Neo4j Java driver](https://github.com/neo4j/neo4j-java-driver) to `6.1.0`.
 
 ---
 
@@ -173,13 +175,26 @@ The module updates EclipseStore from `1.4.0` to [`4.0.1`](https://github.com/ecl
 
 ## Cloud
 
+### Object Storage
+[Micronaut Object Storage](https://micronaut-projects.github.io/micronaut-object-storage/snapshot/guide/) adds support for [Paginated Listing](https://micronaut-projects.github.io/micronaut-object-storage/snapshot/guide/#paginatedListing), and [Bucket and Container Management APIs](https://micronaut-projects.github.io/micronaut-object-storage/snapshot/guide/#bucketManagement).
+
+### Tracing
+[Micronaut Tracing](https://micronaut-projects.github.io/micronaut-tracing/snapshot/guide/) updates to [Open Telemetry](https://github.com/open-telemetry/opentelemetry-java) `1.62.0`.
+
+### Kubernetes
+[Micronaut Kubernetes](https://micronaut-projects.github.io/micronaut-kubernetes/snapshot/guide/) updates to [Kubernetes Java client](https://github.com/kubernetes-client/java) `26.0.0`. 
+
 ### AWS
+[Micronaut AWS](https://micronaut-projects.github.io/micronaut-aws/snapshot/guide/) updates AWS SDK v2 to `2.44.7`, AWS Lambda Java Serialization to 1.4.0`, and runtime interface client to `2.10.1`.
 
 ### Azure
+[Micronaut Azure](https://micronaut-projects.github.io/micronaut-azure/snapshot/guide/) updates to Azure SDK to `1.3.6`, Azure Cosmos to `4.80.0`, and Azure Functions Library to `3.3.0`.
 
 ### GCP
+[Micronaut GCP](https://micronaut-projects.github.io/micronaut-gcp/snapshot/guide/) updates [CloudsEvents SDK](https://github.com/cloudevents/sdk-java) to `4.0.2`, Google Secret Manager to `2.91.0`, Google Auth `1.46.0`, Pub/Sub `1.150.1`, and Functions Framework API `2.0.1`.
 
-### Oracle
+### Oracle Cloud
+[Micronaut Oracle Cloud](https://micronaut-projects.github.io/micronaut-oracle-cloud/snapshot/guide/) updates to OCI SDK `3.86.1`.
 
 ---
 
@@ -195,31 +210,54 @@ The module updates EclipseStore from `1.4.0` to [`4.0.1`](https://github.com/ecl
 
 ---
 
+## Validation 
+[Micronaut Hibernate Validator](https://micronaut-projects.github.io/micronaut-hibernate-validator/snapshot/guide/) updates [Hibernate Validator](https://hibernate.org/validator/) to `9.1.0.Final`.
+
+---
+
+## Security
+[Micronaut Security](https://micronaut-projects.github.io/micronaut-security/snapshot/guide/) updates [Nimbus JOSE JWT](https://connect2id.com/products/nimbus-jose-jwt) to `10.9`.
+
+The JSR 250 annotation mappers have been moved to a new module `io.micronaut.security:micronaut-security-processor`. Users must replace the annotation processor or Groovy `compileOnly` dependency accordingly.
+
+New security context API/SPI was added: [SecurityContext](https://micronaut-projects.github.io/micronaut-security/snapshot/api/io/micronaut/security/context/SecurityContext.html), [SecurityContextHolder](https://micronaut-projects.github.io/micronaut-security/snapshot/api/io/micronaut/security/context/SecurityContextHolder.html), and [SecurityContextSupplier](https://micronaut-projects.github.io/micronaut-security/snapshot/api/io/micronaut/security/context/SecurityContextSupplier.html), with request-backed behavior wired through the SecurityFilter.
+
+---
+
 ## Reactive Libraries
 
 ### Micronaut Reactor
 
-- Reactor BOM `2024.0.11` → `2025.0.5`
-- `micrometer-context-propagation` `1.1.3` → `1.2.1`
+[Micronaut Reactor](https://micronaut-projects.github.io/micronaut-reactor/snapshot/guide/) updates Reactor to `2025.0.5` and `micrometer-context-propagation` to `1.2.1`.
 
 ### Micronaut RxJava
 
 Micronaut 5 no longer supports RxJava 2. Micronaut 5 users willing to use RxJava should use [Micronaut RxJava 3](https://micronaut-projects.github.io/micronaut-rxjava3/snapshot/guide/).
 
-## Logging
+---
 
-Micronaut Logging updates to Log4j [`2.25.4`](https://logging.apache.org/log4j/2.x/release-notes.html#release-notes-2-25-4)
+## Analytics
+### OpenSearch
+[Micronaut OpenSearch](https://micronaut-projects.github.io/micronaut-opensearch/snapshot/guide/) updates the [OpenSearch Java client](https://github.com/opensearch-project/opensearch-java) to `3.8.0`.
+
+### ElasticSearch
+[Micronaut ElasticSearch](https://micronaut-projects.github.io/micronaut-elasticsearch/snapshot/guide/) updates the [ElasticSearch Java Client](https://github.com/elastic/elasticsearch-java) to `9.4.0`.
 
 ## Micrometer
+[Micronaut Micrometer](https://micronaut-projects.github.io/micronaut-micrometer/snapshot/guide/) updates:
 
-Third-Party Upgrades
+- [Micrometer](https://github.com/micrometer-metrics/micrometer) to `1.16.5`.
+- `micrometer-tracing` to `1.6.5`.
+- `metrics-core` to `4.2.38`.
+- `prometheus-metrics-exporter-pushgateway` to `1.5.1`.
+- `datasource-micrometer` to `2.2.1`.
 
-- [Micrometer](https://github.com/micrometer-metrics/micrometer): 1.15.4 → 1.16.5
-- micrometer-tracing: 1.5.4 → 1.6.5
-- metrics-core: 4.2.37 → 4.2.38
-- prometheus-metrics-exporter-pushgateway: 1.4.1 → 1.5.1
-- datasource-micrometer: 1.2.0 → 2.2.1
+---
 
+## API
+
+### JAX-RS
+[Micronaut JAX-RS](https://micronaut-projects.github.io/micronaut-jaxrs/snapshot/guide/) updates to Jakarta REST API `4.0.0`.
 
 ### GraphQL
 [Micronaut GraphQL](https://micronaut-projects.github.io/micronaut-graphql/snapshot/guide/) updates:
@@ -231,41 +269,64 @@ Third-Party Upgrades
 
 [Micronaut gRPC](https://micronaut-projects.github.io/micronaut-grpc/snapshot/guide/) adds the `io.micronaut.grpc:micronaut-grpc-inprocess` module to ease testing. It updates to:
 
-- gRPC Java `1.80.0`.
-- Protobuf `4.34.1`
-- gRPC Kotlin `1.5.0`.
-
-### NATS
-[Micronaut NATS](https://micronaut-projects.github.io/micronaut-spring/nats/guide/) updates to:
-
-- [NATS - Java Client](https://github.com/nats-io/nats.java) from `2.23.0` to `2.25.3`. 
-
-### Neo4J
-[Micronaut Neo4J](https://micronaut-projects.github.io/micronaut-neo4j/snapshot/guide/) updates to:
-
-- The [Neo4j Java driver](https://github.com/neo4j/neo4j-java-driver) to `6.1.0`.
+- gRPC Java to `1.80.0`.
+- Protobuf to `4.34.1`.
+- gRPC Kotlin to `1.5.0`.
 
 ### Spring
-
 [Micronaut Spring](https://micronaut-projects.github.io/micronaut-spring/snapshot/guide/) updates to
  
-- Spring Boot: 3.5.11 → 4.0.5
-- Spring: 6.2.16 → 7.0.7
+- Spring Boot `4.0.5`.
+- Spring `7.0.7`.
+
+---
+
+## Messaging
+
+### Kafka
+[Micronaut Kafka](https://micronaut-projects.github.io/micronaut-kafka/snapshot/guide/) updates to [Apache Kafka](https://github.com/apache/kafka) `4.2.0`.
+
+### RABBITMQ
+[Micronaut RabbitMQ](https://micronaut-projects.github.io/micronaut-rabbitmq/snapshot/guide/) updates the [RabbitMQ Java client](https://github.com/rabbitmq/rabbitmq-java-client) to `5.30.0`.
+
+### NATS
+[Micronaut NATS](https://micronaut-projects.github.io/micronaut-spring/nats/guide/) updates the [NATS - Java Client](https://github.com/nats-io/nats.java) to `2.25.3`. 
+
+### JMS
+
+[Micronaut JMS](https://micronaut-projects.github.io/micronaut-jms/nats/guide/) updates to:
+
+- ActiveMQ Classic to `6.2.5`.
+- ActiveMQ Artemis Jakarta client to `2.53.0`.
+- Apache Commons Pool to `2.13.1`.
+
+### MQTT
+[Micronaut MQTT](https://micronaut-projects.github.io/micronaut-mqtt/nats/guide/) updates the HiveMQ MQTT Client to `1.3.14`.
+
+### Pulsar
+[Micronaut Pulsar](https://micronaut-projects.github.io/micronaut-pulsar/nats/guide/) updates [Apache Pulsar](https://github.com/apache/pulsar) Java Client to `4.2.1`.
+
+---
 
 ## Views
 
-## Analytics
-### OpenSearch
-[Micronaut OpenSearch](https://micronaut-projects.github.io/micronaut-opensearch/snapshot/guide/) updates the [OpenSearch Java client](https://github.com/opensearch-project/opensearch-java) to `3.8.0`.
+[Micronaut Views](https://micronaut-projects.github.io/micronaut-views/snapshot/guide/) updates: 
 
-### ElasticSearch
-[Micronaut ElasticSearch](https://micronaut-projects.github.io/micronaut-elasticsearch/snapshot/guide/) updates the [ElasticSearch Java Client](https://github.com/elastic/elasticsearch-java) to `9.4.0`.
+- Soy to `2024-02-26` 
+- Handlebars to `4.5.0`.
+- JTE to `3.2.4`.
+- Thymeleaf to `3.1.5.RELEASE`.
+- Pebble to `4.1.1`.
 
-### JMX
-### Micrometer
+[Turbo](https://micronaut-projects.github.io/micronaut-views/snapshot/guide/#turbo) has moved to its own dependency `io.micronaut.views:micronaut-views-turbo`.
+
+---
 
 ## Miscellaneous
 
+### EMAIL
+[Micronaut Email](https://micronaut-projects.github.io/micronaut-email/snapshot/guide/) updates Mailjet to `6.0.1`, Mailtrap to `1.2.0, and Postmark to `1.13.0`.
+    
 ### ACME
 [Micronaut ACME](https://micronaut-projects.github.io/micronaut-acme/snapshot/guide/) [updates to ACMEJ](https://github.com/shred/acme4j) `5.1.0`. 
 
@@ -276,25 +337,13 @@ It updates:
 - [Hazelcast](https://hazelcast.com/developers/clients/java/) to `5.6.0`.
 - [Infinispan](https://infinispan.org) to `16.1.4`.
 
-## Messaging
 
-### Kafka
-[Micronaut Kafka](https://micronaut-projects.github.io/micronaut-kafka/snapshot/guide/) updates to [Apache Kafka](https://github.com/apache/kafka) `4.2.0`.
+---
 
-### RABBITMQ
-[Micronaut RabbitMQ](https://micronaut-projects.github.io/micronaut-rabbitmq/snapshot/guide/) updates the [RabbitMQ Java client](https://github.com/rabbitmq/rabbitmq-java-client) to `5.30.0`.
+## HOW TO UPGRADE TO MICRONAUT FRAMEWORK 4?
+We have published an [upgrade to Micronaut framework 5 guide](https://github.com/micronaut-projects/micronaut-core/wiki/Update-to-Micronaut-5) to help you upgrade your Micronaut applications.
 
-### JMS
+# NEXT STEPS
+Please refer to the [documentation](https://docs.micronaut.io) for further details, try upgrading your applications, and use [GitHub](https://github.com/micronaut-projects) to report any issues.
 
-It updates: 
-
-- ActiveMQ Classic from `6.1.6` to `6.2.5`.
-- ActiveMQ Artemis Jakarta client from `2.41.0` to `2.53.0`.
-- Apache Commons Pool from `2.12.1` to `2.13.1`.
-
-### MQTT
-It updates the HiveMQ MQTT Client from `1.3.10` to `1.3.14`.
-
-### Pulsar
-
-It updates [Apache Pulsar](https://github.com/apache/pulsar) Java Client from `3.3.9` to `4.2.1`.
+Thanks to all those who contributed to this release! We look forward to your feedback.
