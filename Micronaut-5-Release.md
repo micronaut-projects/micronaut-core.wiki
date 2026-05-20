@@ -2,7 +2,7 @@ The Micronaut Foundation is excited to announce the general availability (GA) re
 
 **Latest Versions**
 
-As adversaries leverage AI for zero-day exploits, it is crucial to keep open-source frameworks and your application code up to date. Micronaut follows [semantic versioning](https://semver.org/). Micronaut 4, the previous major framework release, was [introduced almost 3 years ago](https://micronaut.io/2023/07/14/micronaut-framework-4-0-0-released/). Thus, Micronaut 5 represents a long-overdue opportunity to update the framework to the latest major versions of all transitive dependencies across the more than 70 modules Micronaut includes. We have done that, as you will discover in these release notes. 
+Micronaut 5 is represented by the [Micronaut Platform BOM](https://micronaut-projects.github.io/micronaut-platform/snapshot/guide/) and brings the framework, its modules, and the managed dependency ecosystem up to current major versions. [Micronaut 4](https://micronaut.io/2023/07/14/micronaut-framework-4-0-0-released/) was introduced almost three years ago, so Micronaut 5 is both a major framework release and a broad platform refresh across more than 70 Micronaut modules.
 
 **Build-Time and Speed**
 
